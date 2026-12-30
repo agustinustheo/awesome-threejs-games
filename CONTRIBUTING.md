@@ -17,8 +17,8 @@ Small, odd and unfinished is fine. How a game was made does not matter: by hand 
 ## Add a game by pull request
 
 1. Copy a file in `games/` to `games/your-game.json` and fill it in. `commit` is the full commit you want reviewed. `play` is `null` if it has no page to play on.
-2. Run `node scripts/check.mjs your-game --online --scan`. It needs Node 22 and nothing else.
-3. Run `node scripts/readme.mjs`. It writes `README.md` and `games.json`, so do not edit those by hand.
+2. Run `node scripts/check.ts your-game --online --scan`. It needs Node 22.18 or newer and nothing else.
+3. Run `node scripts/readme.ts`. It writes `README.md` and `games.json`, so do not edit those by hand.
 
 The scan finds crude problems only. A maintainer reads the code before the merge.
 

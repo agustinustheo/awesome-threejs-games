@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { scanText } from './scan.mjs';
+import { scanText } from './scan.ts';
 
-const what = (t, p = 'a.js') => scanText(p, t).map((f) => `${f.level}: ${f.what}`);
+const what = (t: string, p = 'a.js') => scanText(p, t).map((f) => `${f.level}: ${f.what}`);
 
 test('stops code that hides what it runs', () => {
   assert.ok(what('eval(atob("YWxlcnQoMSk="))').includes('stop: runs decoded text as code'));

@@ -1,0 +1,18 @@
+{
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "packageManager": "pnpm@10.30.1",
+  "scripts": {
+    "typecheck": "tsc",
+    "test": "node --test scripts/*.test.ts",
+    "check": "node scripts/check.ts",
+    "readme": "node scripts/readme.ts"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "typescript": "7.1.2"
+  }
+}

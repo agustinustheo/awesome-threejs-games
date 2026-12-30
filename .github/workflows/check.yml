@@ -15,20 +15,32 @@ jobs:
     env:
       GITHUB_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }
-      - uses: actions/setup-node@v4
-        with: { node-version: 22 }
-      - run: node --test scripts/*.test.mjs
-      - run: node scripts/check.mjs
-      - run: node scripts/readme.mjs --check
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { fetch-depth: 0, persist-credentials: false }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: 22, package-manager-cache: false }
+      - run: node --test scripts/*.test.ts
+      - run: node scripts/check.ts
+      - run: node scripts/readme.ts --check
       - name: Look at the games that this pull request adds or changes
         if: github.event_name == 'pull_request'
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
         run: |
           slugs=$(git diff --name-only --diff-filter=AM "$BASE"...HEAD -- games | sed -E 's#^games/(.*)\.json$#\1#')
-          if [ -n "$slugs" ]; then echo "$slugs" | xargs node scripts/check.mjs --online --scan; fi
+          if [ -n "$slugs" ]; then echo "$slugs" | xargs node scripts/check.ts --online --scan; fi
       - name: Look at all addresses
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        run: node scripts/check.mjs --online
+        run: node scripts/check.ts --online
+  types:
+    if: github.event_name == 'push' || github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: 22, package-manager-cache: false }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
