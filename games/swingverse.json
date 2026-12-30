@@ -1,0 +1,25 @@
+{
+  "slug": "swingverse",
+  "title": "swingverse",
+  "summary": "Third-person rope-swinging game across a painted Brooklyn at dusk: swing between towers, explore, or race checkpoints against the clock.",
+  "kind": "threejs",
+  "genre": "sandbox",
+  "author": "earthtojake",
+  "repo": "earthtojake/swingverse",
+  "commit": "3760bcda05e98f475e29cfc59ce270ed858d2ac5",
+  "reviewed": "2026-12-30",
+  "play": "https://swingverse.app/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "W+E to leap and catch a line, release E to launch, Space to jump, Q to dive, Shift to sprint. Touch buttons on phones.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

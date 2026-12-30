@@ -1,0 +1,25 @@
+{
+  "slug": "wumpus-torture-simulator",
+  "title": "Wumpus Torture Simulator",
+  "summary": "Ragdoll physics sandbox: hit and dissolve a cartoon character with tools, and earn coins from damage to unlock more.",
+  "kind": "threejs",
+  "genre": "sandbox",
+  "author": "winchxyz",
+  "repo": "winchxyz/wumpus-torture-simulator",
+  "commit": "8ed4926c1f859da2cfa29913cc7057b0a10ce5ce",
+  "reviewed": "2026-12-30",
+  "play": "https://winchxyz.github.io/wumpus-torture-simulator/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": true,
+  "ai": false,
+  "controls": "Mouse drags body parts, and the toolbar selects tools (hands, blunt, sharp, explosive).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

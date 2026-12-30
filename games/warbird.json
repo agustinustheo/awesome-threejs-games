@@ -1,0 +1,25 @@
+{
+  "slug": "warbird",
+  "title": "Warbird",
+  "summary": "Fly a Little Bird-style helicopter over mountains through hover, slalom and landing challenges, and pop practice balloons.",
+  "kind": "threejs",
+  "genre": "simulation",
+  "author": "jdubba1",
+  "repo": "jdubba1/warbird",
+  "commit": "251d6d85cbe5eedbebf7625a8df7fd2430f8d1a1",
+  "reviewed": "2026-12-30",
+  "play": "https://warbird.jimbo.sh",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "MH-6 model CC BY 4.0 (credited); Three.js MIT; Caveat and Patrick Hand fonts OFL 1.1; Doodle shader adapted from another project",
+  "fanMade": true,
+  "ai": false,
+  "controls": "W/S collective, A/D yaw, Q/E roll, mouse pitch and roll, Space/Ctrl pitch, left click fire, C camera, gamepad supported",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

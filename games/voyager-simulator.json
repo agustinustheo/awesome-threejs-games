@@ -1,0 +1,25 @@
+{
+  "slug": "voyager-simulator",
+  "title": "Voyager Simulator",
+  "summary": "WebXR space shooter built with A-Frame: head-aimed combat, a story campaign, weapon upgrades and a leaderboard.",
+  "kind": "threejs",
+  "genre": "shooter",
+  "author": "PillCrew",
+  "repo": "PillCrew/voyager-simulator",
+  "commit": "552767a3fc1c387f1310d1c805ead38945feae05",
+  "reviewed": "2026-12-30",
+  "play": "https://heyvr.io/arcade/games/voyager-simulator",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Head gaze to aim and lock on; VR headset or desktop mouse. No touch controls seen.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

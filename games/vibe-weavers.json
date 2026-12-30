@@ -1,0 +1,25 @@
+{
+  "slug": "vibe-weavers",
+  "title": "VIBE_WEAVERS",
+  "summary": "Browser 3D playground with FPS and vehicle modes, a timed portal race with countdown and finish, and PeerJS multiplayer.",
+  "kind": "threejs",
+  "genre": "sandbox",
+  "author": "leoawen",
+  "repo": "leoawen/vibe-weavers",
+  "commit": "abcd7ca7a4a1befb4657b6bca2623a5b568d1058",
+  "reviewed": "2026-12-30",
+  "play": "https://leoawen.github.io/vibe-weavers/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "WASD move, Shift sprint, mouse look (per README).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "hook-a-fish",
+  "title": "Hook a Fish",
+  "summary": "Fishing game against a countdown: use the pointer to hook fish and score points before the clock runs out.",
+  "kind": "threejs",
+  "genre": "arcade",
+  "author": "dammafra",
+  "repo": "dammafra/hook-a-fish",
+  "commit": "f2b187dabd2fe41fdb60c0608c86d76987e7f9a3",
+  "reviewed": "2026-12-30",
+  "play": "https://hook-a-fish.dammafra.dev",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "AGPL-3.0",
+  "assets": "CC0 and CC-BY models, credited in the game",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Pointer movement (mouse), pause and mute buttons",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

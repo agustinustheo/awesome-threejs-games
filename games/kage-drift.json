@@ -1,0 +1,25 @@
+{
+  "slug": "kage-drift",
+  "title": "KAGE DRIFT",
+  "summary": "Browser drift racing on procedural neon tracks: three laps or drift mode, nitro boost, garage colours. Three.js with React.",
+  "kind": "threejs",
+  "genre": "racing",
+  "author": "ISBANDURAHUMAN-R",
+  "repo": "ISBANDURAHUMAN-R/KAGE_-DRIFT",
+  "commit": "2f706c5f7d588264a153164428c3e814ed135670",
+  "reviewed": "2026-12-30",
+  "play": "https://isbandurahuman-r.github.io/KAGE_-DRIFT/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "Cars and tracks built in code; no asset licence file seen.",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Keyboard steering, handbrake drift and nitro; touch gamepad on mobile (README).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

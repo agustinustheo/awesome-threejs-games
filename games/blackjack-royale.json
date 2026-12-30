@@ -1,0 +1,25 @@
+{
+  "slug": "blackjack-royale",
+  "title": "Blackjack Royale",
+  "summary": "Blackjack against two AI players with 3D-rendered cards, 1 to 8 decks, split, double and surrender, and fake chips.",
+  "kind": "threejs",
+  "genre": "board",
+  "author": "hughes-research",
+  "repo": "hughes-research/blackjack",
+  "commit": "23420dc165f85d75036526837c4a43a398eab0e8",
+  "reviewed": "2026-12-30",
+  "play": "https://blackjack.cardplay.life",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "Apache-2.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Mouse click on on-screen game controls (hit, stand, double, split, surrender, insurance).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

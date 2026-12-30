@@ -1,0 +1,25 @@
+{
+  "slug": "procedural-fps",
+  "title": "Procedural FPS",
+  "summary": "Browser first-person shooter with procedural models and sounds, five mission levels, endless mode and boss fights.",
+  "kind": "threejs",
+  "genre": "shooter",
+  "author": "YFL4K",
+  "repo": "YFL4K/fps-game",
+  "commit": "75024ac07ca8ac255128b34fb520ef6c2666b69b",
+  "reviewed": "2026-12-30",
+  "play": "https://yfl4k.github.io/fps-game/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "no external art; procedural models and WebAudio synthesis (README)",
+  "fanMade": true,
+  "ai": false,
+  "controls": "1-5 or mouse wheel switch weapons, right-click aim, T calls airstrike (README); other keys in index.html",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

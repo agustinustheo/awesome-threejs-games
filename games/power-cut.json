@@ -1,0 +1,25 @@
+{
+  "slug": "power-cut",
+  "title": "Power Cut",
+  "summary": "First-person browser horror: run a facility's power grid, keep threats frozen with light, and survive until dawn.",
+  "kind": "threejs",
+  "genre": "horror",
+  "author": "Ghostofzenin08",
+  "repo": "Ghostofzenin08/power-cut",
+  "commit": "448cc38638a89663f6db93e480ae50ddb296a6bf",
+  "reviewed": "2026-12-30",
+  "play": "https://ghostofzenin08.github.io/power-cut/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "Procedural textures and meshes; ASSETS.md says CC0 for any downloaded asset.",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse look with pointer lock; F flashlight, E interact, C crouch (docs/HOW_TO_PLAY.md).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

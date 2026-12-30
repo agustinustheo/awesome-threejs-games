@@ -1,0 +1,25 @@
+{
+  "slug": "turbo-kart-rally",
+  "title": "Turbo Kart Rally",
+  "summary": "Mario Kart-style arcade racer: eight racers, item boxes, AI drivers, laps and finish order, with all assets generated in code.",
+  "kind": "threejs",
+  "genre": "racing",
+  "author": "bridge-mind",
+  "repo": "bridge-mind/turbo-kart-rally",
+  "commit": "c52aca3f10c7995884c316810cac6514daa40e9c",
+  "reviewed": "2026-12-30",
+  "play": "https://bridge-mind.github.io/turbo-kart-rally/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "README says every mesh, texture, sound and music track is generated in code; the tree has no model, texture or audio files.",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Keyboard or gamepad (per README).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

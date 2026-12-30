@@ -1,0 +1,25 @@
+{
+  "slug": "datacenter-survival",
+  "title": "Datacenter Survival",
+  "summary": "Build and run a datacenter: wire power, manage heat and cooling, hit PUE targets across a 13-level campaign and survival mode.",
+  "kind": "threejs",
+  "genre": "simulation",
+  "author": "pshenok",
+  "repo": "pshenok/datacenter-survival",
+  "commit": "3f2582972119828322ee3a1e57c1bf19256e8f02",
+  "reviewed": "2026-12-30",
+  "play": "https://pshenok.github.io/datacenter-survival/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "Not stated. No image or audio assets were checked; the game draws its meshes in code.",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse to place and select, right or middle drag or WASD and arrows to pan, T for the thermal overlay",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

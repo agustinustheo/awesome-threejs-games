@@ -1,0 +1,25 @@
+{
+  "slug": "emerald-bayou",
+  "title": "Emerald Bayou",
+  "summary": "Airboat game in a streamed south Florida swamp: jobs, races, fishing and wanted-star chases with cash and best-score progress.",
+  "kind": "threejs",
+  "genre": "simulation",
+  "author": "Vheissu",
+  "repo": "Vheissu/emerald-bayou",
+  "commit": "76a9414dee6a45a5dc4debf15ec053fa4f300eea",
+  "reviewed": "2026-12-30",
+  "play": "https://vheissu.github.io/emerald-bayou/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "W/S throttle and reverse, A/D rudder, drag to look, C reel, E interact, G anchor, M jobs board",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

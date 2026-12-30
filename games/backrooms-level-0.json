@@ -1,0 +1,25 @@
+{
+  "slug": "backrooms-level-0",
+  "title": "Backrooms: Level 0",
+  "summary": "Found-footage browser horror: explore a procedural Backrooms level through a VHS camcorder, avoid threats and find the exit.",
+  "kind": "threejs",
+  "genre": "horror",
+  "author": "LuisEduardoGE",
+  "repo": "LuisEduardoGE/backrooms-game",
+  "commit": "fdc6bffbff54698d9f06dba649d53912b848b58d",
+  "reviewed": "2026-12-30",
+  "play": "https://luiseduardoge.github.io/backrooms-game/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "Textures CC0 or CC BY 4.0 (Yasu carpet and ceiling); models Poly Haven CC0; fonts OFL.",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Keyboard and mouse on desktop with pointer lock; the device gate blocks narrow or touch windows (README, src/main.ts).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

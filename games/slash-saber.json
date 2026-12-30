@@ -1,0 +1,25 @@
+{
+  "slug": "slash-saber",
+  "title": "Slash Saber",
+  "summary": "Slash obstacles with a mouse-driven sword in an endless rush; the run ends after three hits.",
+  "kind": "threejs",
+  "genre": "action",
+  "author": "honzaap",
+  "repo": "honzaap/SlashSaber",
+  "commit": "ab740a74b9a71cebc79f70c966ca6f35799974fc",
+  "reviewed": "2026-12-30",
+  "play": "https://honzaap.github.io/SlashSaber/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "CC-BY-4.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse to slash obstacles; some can only be cut from one direction.",
+  "notice": "Collects usage statistics",
+  "ours": false,
+  "image": null
+}

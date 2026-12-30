@@ -1,0 +1,25 @@
+{
+  "slug": "supaplex-neon",
+  "title": "SUPAPLEX // NEON",
+  "summary": "Neon Supaplex-style puzzle in Three.js: push Zonks, collect Infotrons and reach the exit across six hand-made levels.",
+  "kind": "threejs",
+  "genre": "puzzle",
+  "author": "VictorZakharov",
+  "repo": "VictorZakharov/supaplex-glm3f",
+  "commit": "b122afbc5df62127c4f80ec60113a0e161b1ae69",
+  "reviewed": "2026-12-30",
+  "play": "https://victorzakharov.github.io/supaplex-glm3f/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "all art and audio procedural (README)",
+  "fanMade": true,
+  "ai": true,
+  "controls": "Arrows or WASD move, Space or Enter hold or confirm, R restart, P or Esc pause (README)",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

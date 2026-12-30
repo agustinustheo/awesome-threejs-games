@@ -1,0 +1,25 @@
+{
+  "slug": "grunn-op-scheuvels",
+  "title": "Grunn op scheuvels",
+  "summary": "Skate the frozen canals and walk the centre of Groningen in three.js; collect stamps by visiting landmark spots.",
+  "kind": "threejs",
+  "genre": "adventure",
+  "author": "Luuk-Ros",
+  "repo": "Luuk-Ros/grunn-op-scheuvels",
+  "commit": "f7b01cfa38c50e96eb02f16737a337a30980c76b",
+  "reviewed": "2026-12-30",
+  "play": "https://scheuvels.grunn.cc",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "Own models, textures, texts and images are CC BY 4.0; map data and materials keep their source licences (CREDITS.md); spoken stories have separate terms",
+  "fanMade": true,
+  "ai": true,
+  "controls": "Keyboard to skate, and an on-screen thumb stick on touch devices (input.ts)",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

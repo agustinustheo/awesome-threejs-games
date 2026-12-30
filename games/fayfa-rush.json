@@ -1,0 +1,25 @@
+{
+  "slug": "fayfa-rush",
+  "title": "Fayfa Rush",
+  "summary": "Race against five rivals on a fictional mountain road in Jazan, Saudi Arabia, and chase your best time. Arabic and English.",
+  "kind": "threejs",
+  "genre": "racing",
+  "author": "n201n",
+  "repo": "n201n/fayfa-rush",
+  "commit": "8ea60c982c39f4776c7f1ee2fcf708970d41072d",
+  "reviewed": "2026-12-30",
+  "play": "https://fayfa-rush.n200n.chatgpt.site/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Arrows or WASD steer and accelerate; Space and Shift drift and boost; C or 1-6 camera; Esc pauses.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

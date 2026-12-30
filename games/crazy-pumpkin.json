@@ -1,0 +1,25 @@
+{
+  "slug": "crazy-pumpkin",
+  "title": "Crazy Pumpkin",
+  "summary": "Halloween arcade game: fight waves of skeletons, ghosts and pumpkins with three lives, candy power-ups and bosses.",
+  "kind": "threejs",
+  "genre": "arcade",
+  "author": "Snokke",
+  "repo": "Snokke/crazy-pumpkin",
+  "commit": "d889f44a382846a4a1cae1ff188fc30d8a993e6b",
+  "reviewed": "2026-12-30",
+  "play": "https://crazy-pumpkin.andriibabintsev.com",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Keyboard (keyboard-config.js).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "racez-io",
+  "title": "Racez.io",
+  "summary": "Multiplayer 3D car racing in the browser: party codes, WebRTC lobbies, timed laps through checkpoint gates, and a leaderboard.",
+  "kind": "threejs",
+  "genre": "racing",
+  "author": "MankyDanky",
+  "repo": "MankyDanky/web-racing",
+  "commit": "49d3db2b11585ab3ab4dc0e424f58d50256a8a27",
+  "reviewed": "2026-12-30",
+  "play": "https://racez.io",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "MIT",
+  "assets": "Not stated. Track and car models are binary files in frontend/public/models and were not checked.",
+  "fanMade": false,
+  "ai": false,
+  "controls": "W accelerate, S brake or reverse, A and D steer, R reset to last checkpoint; virtual joystick on mobile",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

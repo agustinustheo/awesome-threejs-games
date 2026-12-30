@@ -1,0 +1,25 @@
+{
+  "slug": "nexus-the-sentient-galaxy",
+  "title": "NEXUS: The Sentient Galaxy",
+  "summary": "Browser space RPG: fly ships, fight pirates, land on planets, trade and chat with other pilots in shared star systems.",
+  "kind": "threejs",
+  "genre": "rpg",
+  "author": "SJA-Pathway",
+  "repo": "SJA-Pathway/PlayPath",
+  "commit": "efdf771a0c75620517e646b804e7b698188d678d",
+  "reviewed": "2026-12-30",
+  "play": "https://playpath.sjapathway.com/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": "MIT",
+  "assets": "procedural audio and shaders; no binary art noted",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Keyboard (keydown/keyup in src/core/input.ts) plus mouse with pointer lock on canvas click",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

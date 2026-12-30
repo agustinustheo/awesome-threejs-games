@@ -1,0 +1,25 @@
+{
+  "slug": "wemble-guys",
+  "title": "Wemble Guys",
+  "summary": "Browser party game: last player standing on a collapsing hex arena, with Rapier physics and peer-to-peer multiplayer rooms.",
+  "kind": "threejs",
+  "genre": "arcade",
+  "author": "grep-many",
+  "repo": "grep-many/wemble-guys",
+  "commit": "c6027b0ef2a5b4a65efe4c85a79a762309b5f8f6",
+  "reviewed": "2026-12-30",
+  "play": "https://grep-many.github.io/wemble-guys/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD or arrow keys move, Space jumps, Enter or F waves; joystick through Playroomkit.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

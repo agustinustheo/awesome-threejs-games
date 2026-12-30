@@ -1,0 +1,25 @@
+{
+  "slug": "poimandres-racing-game",
+  "title": "Poimandres Racing Game",
+  "summary": "Racing game in react-three-fiber with raycast vehicle physics, a timed finish screen and an online leaderboard.",
+  "kind": "threejs",
+  "genre": "racing",
+  "author": "pmndrs",
+  "repo": "pmndrs/racing-game",
+  "commit": "7816a5d954b75e6ad853ae4e4f0cbbd628072643",
+  "reviewed": "2026-12-30",
+  "play": "https://racing.pmnd.rs/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "README says CC0 assets only; I did not open the .blend or .hdr files to confirm.",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Keyboard (src/controls/Keyboard.ts); gamepad not checked.",
+  "notice": "Optional sign-in",
+  "ours": false,
+  "image": null
+}

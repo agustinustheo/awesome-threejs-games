@@ -1,0 +1,25 @@
+{
+  "slug": "greenroute-emergency-traffic-priority-simulator",
+  "title": "GreenRoute: Emergency Traffic Priority Simulator",
+  "summary": "Emergency vehicle driving game in a procedural 3D city: run timed missions with ambulances, fire engines and police cars.",
+  "kind": "threejs",
+  "genre": "simulation",
+  "author": "Shreyash-dev06",
+  "repo": "Shreyash-dev06/GreenRoute-Emergency-Traffic-Simulator",
+  "commit": "eeabb4f20d99d631e798f0d491a646a49aa9c1c1",
+  "reviewed": "2026-12-30",
+  "play": "https://greenroute.ai.studio",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD or arrows drive, Caps Lock siren and mission start, Space handbrake, C camera, M minimap, Esc pause (README)",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

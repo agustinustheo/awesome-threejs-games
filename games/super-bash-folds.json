@@ -1,0 +1,25 @@
+{
+  "slug": "super-bash-folds",
+  "title": "Super Bash Folds",
+  "summary": "Local platform fighter with stock and timed matches, CPU opponents, controllers and fighter and stage packs added as folders.",
+  "kind": "threejs",
+  "genre": "action",
+  "author": "blancmathis",
+  "repo": "blancmathis/Super_Bash_Folds",
+  "commit": "1028a3b739ef54efdcbe5a2ef0ad1714fe569c47",
+  "reviewed": "2026-12-30",
+  "play": "https://super-bash-folds.spry-crumb-3668.chatgpt.site/play/index.html",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "Project assets are CC0-1.0. Third-party assets are listed in THIRD_PARTY_ASSETS.md with their own licenses (Quaternius, OpenGameArt).",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Keyboard or gamepad, remappable controls (README)",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

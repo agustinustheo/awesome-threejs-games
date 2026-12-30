@@ -1,0 +1,25 @@
+{
+  "slug": "boxy-run",
+  "title": "Boxy Run",
+  "summary": "Temple Run-style endless runner in three.js: dodge trees by jumping and switching lanes; the score rises until a collision ends the run.",
+  "kind": "threejs",
+  "genre": "arcade",
+  "author": "wanfungchui",
+  "repo": "wanfungchui/Boxy-Run",
+  "commit": "0a82a1e91b2b0258ef2eb8775aef013bf54ccf7f",
+  "reviewed": "2026-12-30",
+  "play": "https://wanfungchui.github.io/Boxy-Run/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "Apache-2.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Up to jump, Left and Right to switch lanes, P to pause (index.html)",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

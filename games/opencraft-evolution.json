@@ -1,0 +1,25 @@
+{
+  "slug": "opencraft-evolution",
+  "title": "OpenCraft Evolution",
+  "summary": "Free open-source voxel survival sandbox in the browser: mine, craft, survive the night, build with friends, in four looks.",
+  "kind": "threejs",
+  "genre": "sandbox",
+  "author": "playdrop-ai",
+  "repo": "playdrop-ai/opencraft-evolution",
+  "commit": "d4f3ec737ed59cb77b202c363a09196b75882217",
+  "reviewed": "2026-12-30",
+  "play": "https://www.playdrop.ai/@mnouz/opencraft-evolution",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "MIT",
+  "assets": "MIT for the PlayDrop wildlife pack and meshoptimizer code; other art is the authors' own per docs/CREDITS.md.",
+  "fanMade": false,
+  "ai": false,
+  "controls": "",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "rock-paper-scissors-3d",
+  "title": "Rock Paper Scissors 3D",
+  "summary": "Click rock, paper or scissors in a 3D scene against the computer; play best-of-three, five, seven or endless.",
+  "kind": "threejs",
+  "genre": "arcade",
+  "author": "michaelkolesidis",
+  "repo": "michaelkolesidis/rock-paper-scissors-3d",
+  "commit": "b010642b5152e8603a07d07796cc879f3f968eb7",
+  "reviewed": "2026-12-30",
+  "play": "https://rockpaperscissors3d.michaelkolesidis.com",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "AGPL-3.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse click on the rock, paper or scissors objects; hover states as well.",
+  "notice": "Collects usage statistics",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "saltline",
+  "title": "Saltline",
+  "summary": "Browser FPS with waves, weapons and extraction objectives, built on a vendored Three.js r180 with bundled assets.",
+  "kind": "threejs",
+  "genre": "shooter",
+  "author": "realskyrin",
+  "repo": "realskyrin/fps3ademo-saltline",
+  "commit": "27fec5fe972c22d79440e9b5670b9590f8b3c13a",
+  "reviewed": "2026-12-30",
+  "play": "https://realskyrin.github.io/fps3ademo-saltline/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Keyboard and mouse FPS controls (README: DEPLOY to start); details not read.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

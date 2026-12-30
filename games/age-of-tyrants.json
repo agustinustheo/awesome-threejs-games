@@ -1,0 +1,25 @@
+{
+  "slug": "age-of-tyrants",
+  "title": "Age of Tyrants",
+  "summary": "Run an economy through four ages, command dinosaur armies and take the islands, alone or with friends.",
+  "kind": "threejs",
+  "genre": "strategy",
+  "author": "agustinustheo",
+  "repo": "agustinustheo/age-of-tyrants",
+  "commit": "be89dd14802e50ce9210afc78e4556e83c473573",
+  "reviewed": "2026-12-30",
+  "play": "https://ageoftyrants.mitrateklabs.com",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "AGPL-3.0",
+  "assets": "Art CC BY-SA 4.0, sound CC0",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse and keyboard, or touch: tap to order, drag to scroll, pinch to zoom",
+  "notice": "Collects usage statistics",
+  "ours": true,
+  "image": null
+}

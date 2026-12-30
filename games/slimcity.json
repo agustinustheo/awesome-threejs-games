@@ -1,0 +1,25 @@
+{
+  "slug": "slimcity",
+  "title": "SlimCity",
+  "summary": "Browser city builder with zoning, roads, power, economy and milestones, simulated in a web worker and.",
+  "kind": "threejs",
+  "genre": "simulation",
+  "author": "rbenzing",
+  "repo": "rbenzing/SlimCityGame",
+  "commit": "4dff98d491170cdccf7cc35ecd984c1639b985b0",
+  "reviewed": "2026-12-30",
+  "play": "https://slimcity.netlify.app/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "AGPL-3.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Left drag draws roads or paints zones; WASD and edge-scroll pan; Space pauses; Ctrl+Z and Ctrl+Y undo and redo.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "claw-machine-3d",
+  "title": "Claw Machine 3D",
+  "summary": "Browser 3D claw machine: aim and drop the claw, grab toys that can slip mid-carry, collect coins and achievements saved locally.",
+  "kind": "threejs",
+  "genre": "arcade",
+  "author": "neciszhang",
+  "repo": "neciszhang/claw3d",
+  "commit": "e03644505f26ac2fbf801085f0c4e016e764a069",
+  "reviewed": "2026-12-30",
+  "play": "https://neciszhang.github.io/claw3d/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Arrow keys or WASD move the claw; Space or Enter for START; virtual joystick on touch.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

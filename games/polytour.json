@@ -1,0 +1,25 @@
+{
+  "slug": "polytour",
+  "title": "Polytour",
+  "summary": "Multiplayer property-trading board game in Three.js for 2 to 8 players; win by bankrupting rivals or completing monopolies.",
+  "kind": "threejs",
+  "genre": "board",
+  "author": "Rusutsu-Studios",
+  "repo": "Rusutsu-Studios/Polytour",
+  "commit": "5366adb2c9f8e4cdcfd81b3182b63a27e443a859",
+  "reviewed": "2026-12-30",
+  "play": "https://polytour.fun",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "Apache-2.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Point and click or tap for board, buttons and dice; phone play through the browser (README).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

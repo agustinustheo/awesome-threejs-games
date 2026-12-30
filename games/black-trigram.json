@@ -1,0 +1,25 @@
+{
+  "slug": "black-trigram",
+  "title": "Black Trigram (흑괘)",
+  "summary": "Two-fighter 3D martial arts sim with eight stances, vital-point targeting and AI opponents. Ends in a match winner.",
+  "kind": "threejs",
+  "genre": "action",
+  "author": "Hack23",
+  "repo": "Hack23/blacktrigram",
+  "commit": "8007404dde1bbd98a47f3ffb7c7c44c0cbace3b5",
+  "reviewed": "2026-12-30",
+  "play": "https://blacktrigram.com/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "Apache-2.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Keyboard (keydown handler in src/App.tsx); exact bindings not read.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

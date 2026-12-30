@@ -1,0 +1,25 @@
+{
+  "slug": "birodalmak-empires",
+  "title": "Birodalmak / Empires",
+  "summary": "Turn-based 4X strategy on a hex map with a three.js 3D view, five victory paths and optional asynchronous multiplayer.",
+  "kind": "threejs",
+  "genre": "strategy",
+  "author": "lospolosadwords-dev",
+  "repo": "lospolosadwords-dev/birodalmak",
+  "commit": "5757369a63445c1d71b82f850243d2dbe8ea6e0b",
+  "reviewed": "2026-12-30",
+  "play": "https://skynet.lospolo.hu/birodalmak/en/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Mouse clicks and keyboard in the turn-based hex map UI.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "wushan",
+  "title": "游历五山 (Wushan)",
+  "summary": "Ride, cycle or play football across the SCAU campus in the browser, with an achievement system. Three.js and Rapier.",
+  "kind": "threejs",
+  "genre": "adventure",
+  "author": "KevinYoung-Kw",
+  "repo": "KevinYoung-Kw/scau-wushan",
+  "commit": "534d3bb162eb88e51a3697ea36151c19401374cf",
+  "reviewed": "2026-12-30",
+  "play": "https://wushan.kw-aigc.cn/play.html",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "GPL-3.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Keyboard and mouse; Space to grab a ledge (per README). Touch not seen.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

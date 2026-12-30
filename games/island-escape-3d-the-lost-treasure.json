@@ -1,0 +1,25 @@
+{
+  "slug": "island-escape-3d-the-lost-treasure",
+  "title": "Island Escape 3D - The Lost Treasure",
+  "summary": "Third-person treasure hunt on a procedural tropical island: collect artifacts, solve puzzles, dodge hazards, reach the temple and win.",
+  "kind": "threejs",
+  "genre": "adventure",
+  "author": "SUMAIRDERO62",
+  "repo": "SUMAIRDERO62/Island-escape-3dd",
+  "commit": "acd7e622893cf80938a0e46f8d20555c98bd9784",
+  "reviewed": "2026-12-30",
+  "play": "https://island-escape-3dd.vercel.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD or arrows move, Shift run, Space or Enter jump, E interact, P pause; touch joystick in src/input/TouchInput.js.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "super-mango-whimsy",
+  "title": "Super Mango Whimsy",
+  "summary": "Clay-diorama 3D platformer with five timed phases and a goal star, built with Three.js and a TypeScript physics core.",
+  "kind": "threejs",
+  "genre": "platformer",
+  "author": "jonathanperis",
+  "repo": "jonathanperis/super-mango-whimsy",
+  "commit": "0c7d36faba07bdac90de91b8305e3835eebdb10c",
+  "reviewed": "2026-12-30",
+  "play": "https://jonathanperis.dev/super-mango-whimsy/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": null,
+  "assets": "Project assets are All Rights Reserved; textures and audio are AI-generated (Nano Banana 3, Gemini and Lyria 3) per THIRD_PARTY_NOTICES.md; Fredoka OFL 1.1.",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Arrows or WASD move, jump and actions on Space, Z, X, J, K and Shift, Esc or P pause; gamepad and virtual thumb-pad on touch.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

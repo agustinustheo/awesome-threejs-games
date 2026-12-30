@@ -1,0 +1,25 @@
+{
+  "slug": "claude-of-tanks",
+  "title": "Claude of Tanks",
+  "summary": "Browser tank combat with plate armor and ballistics: solo or multiplayer battles in modes such as zone control and capture the flag.",
+  "kind": "threejs",
+  "genre": "action",
+  "author": "Kevin-Liu-01",
+  "repo": "Kevin-Liu-01/Claude-of-Tanks",
+  "commit": "605ad49a04c6ed3d441d593ca48e769caab67ca1",
+  "reviewed": "2026-12-30",
+  "play": "https://cot.kevinliu.studio/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": true,
+  "ai": true,
+  "controls": "Keyboard and mouse (src/game/input.ts), with touch controls on mobile (src/ui/touchControls.ts).",
+  "notice": "Collects usage statistics",
+  "ours": false,
+  "image": null
+}

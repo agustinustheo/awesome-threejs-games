@@ -1,0 +1,25 @@
+{
+  "slug": "apex-formula-2026",
+  "title": "APEX FORMULA 2026",
+  "summary": "Browser open-wheel racing sim: fictional 24-round championship, qualifying, tyre and pit strategy, AI opponents and results.",
+  "kind": "threejs",
+  "genre": "racing",
+  "author": "ahacker-1",
+  "repo": "ahacker-1/apex-formula-2026",
+  "commit": "410198faf310fe3376b07f2415083df8b146fff1",
+  "reviewed": "2026-12-30",
+  "play": "https://apex-formula-2026.vercel.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "Apache-2.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "W/S throttle and brake, A/D steer, Space electric boost, Q/E shift, P box this lap, C camera; gamepad and touch",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

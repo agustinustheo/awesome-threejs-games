@@ -1,0 +1,25 @@
+{
+  "slug": "wizard-s-chess-3d",
+  "title": "Wizard's Chess 3D",
+  "summary": "Chess in a 3D gothic cathedral: chess.js rules, minimax AI, local two-player mode and checkmate detection. Three.js r128.",
+  "kind": "threejs",
+  "genre": "board",
+  "author": "ISBANDURAHUMAN-R",
+  "repo": "ISBANDURAHUMAN-R/3D-CHESS",
+  "commit": "c38776eec93ec825363bdfa9ca44d60b2cdc6da3",
+  "reviewed": "2026-12-30",
+  "play": "https://isbandurahuman-r.github.io/3D-CHESS/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Pointer to select and move pieces, orbit camera buttons, mode button for AI or 2-player.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

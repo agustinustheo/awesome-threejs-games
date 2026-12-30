@@ -1,0 +1,25 @@
+{
+  "slug": "yarn-planet",
+  "title": "Yarn Planet (毛线星球)",
+  "summary": "Walk a small pencil-sketch planet, lay colored thread along your path, connect power and water to wake the town; chapter 2 adds sheep.",
+  "kind": "threejs",
+  "genre": "adventure",
+  "author": "makerjackie",
+  "repo": "makerjackie/yarn-planet",
+  "commit": "9ba74bf4df5473fbef01018f34e070c17e9c056f",
+  "reviewed": "2026-12-30",
+  "play": "https://yarn.ynot.games/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "MIT",
+  "assets": "Not stated. README says every model, character, animation, shader and sound is generated in code, with no imported art or audio files.",
+  "fanMade": false,
+  "ai": true,
+  "controls": "WASD or arrows to walk, Shift run, Space jump, E talk or connect, R reel, J journal, drag to look; phone joystick and buttons",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

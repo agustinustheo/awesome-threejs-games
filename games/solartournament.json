@@ -1,0 +1,25 @@
+{
+  "slug": "solartournament",
+  "title": "SolarTournament",
+  "summary": "Browser space shooter in an asteroid field with a campaign, bots and multiplayer, built on three.js under AGPL.",
+  "kind": "threejs",
+  "genre": "shooter",
+  "author": "JohannesHoppe",
+  "repo": "JohannesHoppe/SolarTournament",
+  "commit": "8d17be540587a1a61604b80d90a350e76b24d935",
+  "reviewed": "2026-12-30",
+  "play": "https://solartournament.games",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": "AGPL-3.0",
+  "assets": "Rocketbox people assets are MIT (Microsoft); interceptor models are the author's own.",
+  "fanMade": false,
+  "ai": false,
+  "controls": "",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

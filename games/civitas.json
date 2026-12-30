@@ -1,0 +1,25 @@
+{
+  "slug": "civitas",
+  "title": "Civitas",
+  "summary": "Browser city builder in three.js where players buy land and every citizen is simulated. Optional multiplayer server over WebSockets.",
+  "kind": "threejs",
+  "genre": "simulation",
+  "author": "reneodlt",
+  "repo": "reneodlt/civitas",
+  "commit": "d7e740e95832bb16812ad047ee44b91c2b7a7675",
+  "reviewed": "2026-12-30",
+  "play": "https://civitas.reneo.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": "AGPL-3.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Mouse pointer on the canvas; keyboard shortcuts H (overlays), N (underground), T (tech tree), M (sound), Tab (map).",
+  "notice": "Collects usage statistics, optional sign-in",
+  "ours": false,
+  "image": null
+}

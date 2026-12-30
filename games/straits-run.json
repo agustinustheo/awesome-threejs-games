@@ -1,0 +1,25 @@
+{
+  "slug": "straits-run",
+  "title": "Straits Run",
+  "summary": "Browser driving game on Singapore expressways: timed point-to-point races, traffic, a garage and online versus rooms.",
+  "kind": "threejs",
+  "genre": "racing",
+  "author": "TheBooleanJulian",
+  "repo": "TheBooleanJulian/straits-run",
+  "commit": "cf27381a8b54f61f747ab2ba71e3763a1eb864d4",
+  "reviewed": "2026-12-30",
+  "play": "https://straits-run.thebooleanjulian.dev",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "AGPL-3.0",
+  "assets": "not stated for car models; road data source not checked",
+  "fanMade": true,
+  "ai": false,
+  "controls": "WASD or arrows drive, Space handbrake, C camera, R reset, Esc pause (README)",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

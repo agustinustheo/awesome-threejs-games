@@ -1,0 +1,25 @@
+{
+  "slug": "webcraft",
+  "title": "WebCraft",
+  "summary": "Browser block sandbox with survival, day and night, the Nether and End dragon fight, redstone, and villages.",
+  "kind": "threejs",
+  "genre": "sandbox",
+  "author": "TomEageer",
+  "repo": "TomEageer/webcraft",
+  "commit": "0107e601c3dfc03db509b15ee176b67ce6acee63",
+  "reviewed": "2026-12-30",
+  "play": "https://tomeageer.com/projects/webcraft/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "CC BY-SA textures and sounds from VoxeLibre; music CC BY-SA (assets/CREDITS.md)",
+  "fanMade": true,
+  "ai": false,
+  "controls": "WASD move, Space jump, Shift sneak, left mouse mine, right mouse place, E inventory, Esc pause (README)",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

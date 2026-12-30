@@ -1,0 +1,25 @@
+{
+  "slug": "castle-defense",
+  "title": "Castle Defense",
+  "summary": "Three.js tower defense: build and upgrade towers to hold the gate through 15 waves on three battlefields.",
+  "kind": "threejs",
+  "genre": "strategy",
+  "author": "rupertgermann",
+  "repo": "rupertgermann/castle-defense",
+  "commit": "be344a1660a0874ccde2d8cc0cb2f768a560cf42",
+  "reviewed": "2026-12-30",
+  "play": "https://rupertgermann.github.io/castle-defense/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Click a build site to pick a tower, drag to orbit, right-drag or two-finger drag to pan, double-click to reframe, arrow keys to choose a battlefield, Tab to mov",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

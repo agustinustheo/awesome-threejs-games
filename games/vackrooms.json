@@ -1,0 +1,25 @@
+{
+  "slug": "vackrooms",
+  "title": "vackrooms",
+  "summary": "First-person backrooms horror: explore an endless seeded maze, avoid a creature that grabs you and respawns you on death.",
+  "kind": "threejs",
+  "genre": "horror",
+  "author": "pablostanley",
+  "repo": "pablostanley/vackrooms",
+  "commit": "ccd3313417eb0a8d7500e96f99a03f2167ffeeba",
+  "reviewed": "2026-12-30",
+  "play": "https://vackrooms.vercel.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "First-person keyboard and mouse, with gamepad support in src/lib/game/gamepad.ts; controls not read in detail.",
+  "notice": "Collects usage statistics",
+  "ours": false,
+  "image": null
+}

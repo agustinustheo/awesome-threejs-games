@@ -1,0 +1,25 @@
+{
+  "slug": "nova-lancer",
+  "title": "NOVA LANCER",
+  "summary": "Rail shooter: shoot formations, dodge fire and beat the boss over a multi-stage mission.",
+  "kind": "threejs",
+  "genre": "shooter",
+  "author": "tanuu5",
+  "repo": "tanuu5/nova-lancer",
+  "commit": "63b63953299994baa05ac27c15c6b836fff0179b",
+  "reviewed": "2026-12-30",
+  "play": "https://tanuu5.github.io/nova-lancer/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated; the game ships no image or audio files (README)",
+  "fanMade": false,
+  "ai": true,
+  "controls": "WASD move, J or Space fire, K bomb, L boost, Q/E roll (README)",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

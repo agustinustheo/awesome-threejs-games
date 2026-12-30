@@ -1,0 +1,25 @@
+{
+  "slug": "leonida",
+  "title": "LEONIDA",
+  "summary": "Open-world crime sandbox on foot and in vehicles: combat, missions, police wanted levels, death and respawn, casino minigames.",
+  "kind": "threejs",
+  "genre": "sandbox",
+  "author": "bridge-mind",
+  "repo": "bridge-mind/leonida",
+  "commit": "c09af18f0a19145930cfb7654498c3ae5e9cba91",
+  "reviewed": "2026-12-30",
+  "play": "https://bridge-mind.github.io/leonida/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": true,
+  "ai": true,
+  "controls": "Keyboard and mouse; click canvas to lock mouse, Esc pauses; see CONTROLS.md",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

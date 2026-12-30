@@ -1,0 +1,25 @@
+{
+  "slug": "voltline",
+  "title": "VOLTLINE",
+  "summary": "Browser 3D arcade combat racer: roof guns, nitro and drift charge, five AI rivals offline or up to six players online.",
+  "kind": "threejs",
+  "genre": "racing",
+  "author": "trung-tlt",
+  "repo": "trung-tlt/Arcade-racing",
+  "commit": "00f02fcd5afbaf483b8c9d3c7246484acc204b8a",
+  "reviewed": "2026-12-30",
+  "play": "https://racing.craftmann.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "W/S throttle and brake, A/D steer, Space drift, Shift nitro, J fires; gamepad and touch supported.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "k8s-games",
+  "title": "K8s Games",
+  "summary": "3D Kubernetes cluster sim: deploy pods, fix incidents, use a kubectl command bar, clear campaign levels or survive Chaos mode.",
+  "kind": "threejs",
+  "genre": "educational",
+  "author": "rohitg00",
+  "repo": "rohitg00/k8sgames",
+  "commit": "af5dbc19b3a41dcb42822572dd766bdf225a1860",
+  "reviewed": "2026-12-30",
+  "play": "https://k8sgames.com",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "Apache-2.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse: click, drag, right-click menu; / opens kubectl bar; Space pauses",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

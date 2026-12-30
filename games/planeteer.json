@@ -1,0 +1,25 @@
+{
+  "slug": "planeteer",
+  "title": "Planeteer",
+  "summary": "Walk, sail, drive and fly around a cel-shaded Earth built from real maps; take jobs scored against par.",
+  "kind": "threejs",
+  "genre": "sandbox",
+  "author": "andreumassanet",
+  "repo": "andreumassanet/planeteer",
+  "commit": "1916e0d520f44474288c0034375a0662fb71ec7f",
+  "reviewed": "2026-12-30",
+  "play": "https://planeteer.vercel.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Keyboard and pointer input (src/input/); E takes a vehicle and M opens the map, per README.",
+  "notice": "Optional sign-in",
+  "ours": false,
+  "image": null
+}

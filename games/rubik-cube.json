@@ -1,0 +1,25 @@
+{
+  "slug": "rubik-cube",
+  "title": "Rubik Cube",
+  "summary": "Rubik's cube puzzle in 3D: drag layers to turn them, scramble, restore, and set the cube size from 2 to 10. Shows a message when solved.",
+  "kind": "threejs",
+  "genre": "puzzle",
+  "author": "pengfeiw",
+  "repo": "pengfeiw/rubiks-cube",
+  "commit": "c30b46d057c7b52b3db4feea3f881174c2bdbd44",
+  "reviewed": "2026-12-30",
+  "play": "https://pengfeiw.github.io/rubiks-cube/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse drag on the cube to turn layers; buttons to scramble and restore; size select from 2 to 10.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

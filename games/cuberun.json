@@ -1,0 +1,25 @@
+{
+  "slug": "cuberun",
+  "title": "CubeRun",
+  "summary": "Endless 3D lane-dodging runner in react-three-fiber: steer left and right to avoid cubes while speed climbs, with local high scores.",
+  "kind": "threejs",
+  "genre": "arcade",
+  "author": "akarlsten",
+  "repo": "akarlsten/cuberun",
+  "commit": "b3581ac0fbaa4293c571d8935c11cb454b29be03",
+  "reviewed": "2026-12-30",
+  "play": "https://cuberun.adamkarlsten.com",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "A/D or Left/Right arrows to steer; on-screen controls on touch devices",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

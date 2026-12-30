@@ -1,0 +1,25 @@
+{
+  "slug": "apex-formula",
+  "title": "APEX FORMULA",
+  "summary": "Browser racing game with fictional teams: qualifying, race weekends, AI drivers, pit stops and results.",
+  "kind": "threejs",
+  "genre": "racing",
+  "author": "bridge-mind",
+  "repo": "bridge-mind/apex-formula",
+  "commit": "e5292b85c9a8773fd2a5e2b55df570d5da963488",
+  "reviewed": "2026-12-30",
+  "play": "https://bridge-mind.github.io/apex-formula/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "W/S throttle and brake, A/D steer, Space DRS hold, E/Q shift, P request pit, C camera; gamepad supported",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

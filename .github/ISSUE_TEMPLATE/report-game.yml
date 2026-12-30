@@ -1,0 +1,18 @@
+name: Report a game
+description: It is unsafe, broken, copied, or yours and you want it gone
+title: 'Report: '
+labels: [report]
+body:
+  - type: input
+    id: game
+    attributes: { label: Which game? }
+    validations: { required: true }
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options: [It does something unsafe, It does not work any more, It has files or code taken from someone else, I made it and want it removed, The entry is wrong]
+    validations: { required: true }
+  - type: textarea
+    id: more
+    attributes: { label: Tell us more, description: 'For something unsafe: the file and line, if you know them. Do not post passwords or keys that you found.' }

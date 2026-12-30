@@ -1,0 +1,25 @@
+{
+  "slug": "spider-simulator",
+  "title": "Spider Simulator",
+  "summary": "Play a jumping spider on a breakfast table: hunt flies for points, dodge the swatter, and duel other spiders in a shared room.",
+  "kind": "threejs",
+  "genre": "simulation",
+  "author": "marginsystems",
+  "repo": "marginsystems/spider-simulator",
+  "commit": "fecfa97a81cdf2743a29ae0ef8df07b849c7da34",
+  "reviewed": "2026-12-30",
+  "play": "https://openwebarcade.com/games/spider-simulator",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Keyboard and touch controls (README). F casts silk. Aim and pounce to hunt flies or other spiders.",
+  "notice": "Optional sign-in",
+  "ours": false,
+  "image": null
+}

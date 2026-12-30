@@ -1,0 +1,27 @@
+{
+  "slug": "stack",
+  "title": "Stack",
+  "summary": "Tap to drop each block onto the tower. A miss ends the run, and your best score is kept.",
+  "kind": "threejs",
+  "genre": "arcade",
+  "author": "akinncar",
+  "repo": "akinncar/expo-stack",
+  "commit": "2c095ab439037b65c00a11dfa1d188324ddd5407",
+  "reviewed": "2026-12-30",
+  "play": "https://stackgame.netlify.app/",
+  "platforms": [
+    "browser",
+    "ios",
+    "android"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Tap the screen to drop the block.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

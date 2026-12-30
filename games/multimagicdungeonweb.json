@@ -1,0 +1,25 @@
+{
+  "slug": "multimagicdungeonweb",
+  "title": "MultiMagicDungeonWeb",
+  "summary": "Browser dungeon crawler: cast Fireball, Frostbolt and Telekinesis, kill voxel dragons and survive spike traps in a Three.js dungeon.",
+  "kind": "threejs",
+  "genre": "action",
+  "author": "dschonholtz",
+  "repo": "dschonholtz/MultiMagicDungeonWeb",
+  "commit": "fe2c847f15cee1cbe53afda4eb13fb5e88fa3366",
+  "reviewed": "2026-12-30",
+  "play": "https://dschonholtz.github.io/MultiMagicDungeonWeb/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse and keyboard. HUD labels: LClick Fireball, RClick Frostbolt, E Telekinesis. Mobile spell buttons and a virtual joystick.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

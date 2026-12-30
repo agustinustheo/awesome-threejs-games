@@ -1,0 +1,25 @@
+{
+  "slug": "earth-defender",
+  "title": "Earth Defender",
+  "summary": "Defend Earth from falling meteorites in a 3D scene: score points, lose life per hit, play alone or in rooms.",
+  "kind": "threejs",
+  "genre": "arcade",
+  "author": "alexprut",
+  "repo": "alexprut/earth-defender",
+  "commit": "5d4d8f0832fc74882a701d6a0dedee23fd494648",
+  "reviewed": "2026-12-30",
+  "play": "https://alexprut.github.io/earth-defender/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Menu buttons choose single player or multiplayer; in-game controls not confirmed.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

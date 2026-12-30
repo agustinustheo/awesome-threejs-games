@@ -1,0 +1,25 @@
+{
+  "slug": "friescraft",
+  "title": "FriesCraft",
+  "summary": "Stack fries and nuggets in a physics sandbox, or hold a fry tower at the target height for 5 seconds in a wind challenge.",
+  "kind": "threejs",
+  "genre": "puzzle",
+  "author": "yuzhang-zhong",
+  "repo": "yuzhang-zhong/mcd-fries-architect",
+  "commit": "29d67e56fd43990ba28646c3371fbd0bd06a26dc",
+  "reviewed": "2026-12-30",
+  "play": "https://yuzhang-zhong.github.io/mcd-fries-architect/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": true,
+  "ai": false,
+  "controls": "Click or tap to place a block; Q/E rotate, W/S tilt; drag to orbit; touch uses on-screen buttons.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

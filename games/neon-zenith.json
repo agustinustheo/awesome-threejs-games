@@ -1,0 +1,25 @@
+{
+  "slug": "neon-zenith",
+  "title": "Neon Zenith",
+  "summary": "Fly a hover car through a procedural rain-soaked Hong Kong city, with four timed time trials, medals and hidden shards.",
+  "kind": "threejs",
+  "genre": "racing",
+  "author": "billpwchan",
+  "repo": "billpwchan/neon-zenith",
+  "commit": "bf7c31a8076e24d482352d4e21cb0066d864324c",
+  "reviewed": "2026-12-30",
+  "play": "https://zenith.billpwchan.art/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Keyboard, gamepad and touch",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

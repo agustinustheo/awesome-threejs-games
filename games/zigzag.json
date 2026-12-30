@@ -1,0 +1,25 @@
+{
+  "slug": "zigzag",
+  "title": "ZigZag",
+  "summary": "Endless 3D ZigZag runner: tap to change the ball's direction, collect gems, and keep score until you fall off.",
+  "kind": "threejs",
+  "genre": "arcade",
+  "author": "michaelkolesidis",
+  "repo": "michaelkolesidis/zigzag",
+  "commit": "3c09ccbbcdff11bc8abc4b3b7444f46ab2e8c13a",
+  "reviewed": "2026-12-30",
+  "play": "https://zigzag.michaelkolesidis.com/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "AGPL-3.0-or-later",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Tap or click, or press a key, to change the ball's direction",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

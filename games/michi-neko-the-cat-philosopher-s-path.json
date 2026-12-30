@@ -1,0 +1,25 @@
+{
+  "slug": "michi-neko-the-cat-philosopher-s-path",
+  "title": "Michi-Neko: The Cat Philosopher's Path",
+  "summary": "Third-person cat exploration in a stylized Kyoto valley, with quests and XP.",
+  "kind": "threejs",
+  "genre": "adventure",
+  "author": "c1t1zen1",
+  "repo": "c1t1zen1/Michi-Neko-The-Cat-Philosophers-Path",
+  "commit": "f58b438cc04a1f6a69e0ca135fd459345a2a9ced",
+  "reviewed": "2026-12-30",
+  "play": "https://c1t1zen1.github.io/Michi-Neko-The-Cat-Philosophers-Path/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Keyboard and mouse drag to look. The README claims mobile support, but touch code was not seen.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

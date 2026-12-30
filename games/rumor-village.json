@@ -1,0 +1,27 @@
+{
+  "slug": "rumor-village",
+  "title": "Rumor Village",
+  "summary": "Drop a rumor into a 3D village of up to 100 neighbors and watch it spread; challenges are scored. Local LLM drives neighbors.",
+  "kind": "threejs",
+  "genre": "simulation",
+  "author": "manuelgscom",
+  "repo": "manuelgscom/rumor-village",
+  "commit": "a7d62c40a03879f730816569da2c066fdbad6f59",
+  "reviewed": "2026-12-30",
+  "play": "https://manuelgs.com/en/rumor-village/demo/",
+  "platforms": [
+    "windows",
+    "linux",
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "Kenney CC0, Nunito OFL, model Apache-2.0 per README",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Pointer click and drag on the 3D village; menus for challenges",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

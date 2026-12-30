@@ -1,0 +1,25 @@
+{
+  "slug": "island-survival",
+  "title": "Island Survival",
+  "summary": "3D survival game on an island: gather, craft, build a shelter, hunt, and survive night enemies.",
+  "kind": "threejs",
+  "genre": "survival",
+  "author": "alexandrosang21",
+  "repo": "alexandrosang21/island-survival",
+  "commit": "70ea8844dc733fe276fe022f313bf5ed784e44e1",
+  "reviewed": "2026-12-30",
+  "play": "https://forest.angelov.gr",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "MIT code; README says sounds are synthesized; no third-party art committed",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD move, mouse look, Shift sprint, Space jump, B notebook, backpack crafting",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

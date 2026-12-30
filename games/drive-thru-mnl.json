@@ -1,0 +1,25 @@
+{
+  "slug": "drive-thru-mnl",
+  "title": "Drive Thru MNL",
+  "summary": "Low-poly driving game on an OpenStreetMap-built Metro Manila (BGC) map: cargo deliveries, cop chases with fines and payouts, touch controls.",
+  "kind": "threejs",
+  "genre": "racing",
+  "author": "ajs0905",
+  "repo": "ajs0905/drive-thru-mnl",
+  "commit": "83d70a2cb27c2505546ec418ba75d325723b9697",
+  "reviewed": "2026-12-30",
+  "play": "https://drive-thru-mnl.vercel.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD or arrows drive, Space handbrake, C look back, R reset, M map, Esc pause (README and controls.ts).",
+  "notice": "Collects usage statistics",
+  "ours": false,
+  "image": null
+}

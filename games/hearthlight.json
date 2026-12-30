@@ -1,0 +1,28 @@
+{
+  "slug": "hearthlight",
+  "title": "Hearthlight",
+  "summary": "Cozy pixel-art adventure: ten story chapters, bosses and mini-games, plus a Party Mode where phones act as controllers.",
+  "kind": "threejs",
+  "genre": "adventure",
+  "author": "Hearthlight",
+  "repo": "Hearthlight/hearthlight.github.io",
+  "commit": "fa1192ceebb3bfd7e8033b6e7d5625a1a9e6a69b",
+  "reviewed": "2026-12-30",
+  "play": "https://hearthlight.github.io/",
+  "platforms": [
+    "browser",
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "MIT",
+  "assets": "Not stated. README says every sprite, texture, model and sound is generated in code, with no image or audio files.",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD or arrows to move, E or Enter to act, Tab for menu; gamepad and phones in Party Mode",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

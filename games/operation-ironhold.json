@@ -1,0 +1,25 @@
+{
+  "slug": "operation-ironhold",
+  "title": "Operation Ironhold",
+  "summary": "Clear ten hostile soldiers from a container yard in three minutes with four weapons; death or the timer ends the round.",
+  "kind": "threejs",
+  "genre": "shooter",
+  "author": "StarKnightt",
+  "repo": "StarKnightt/operation-ironhold",
+  "commit": "93ecc95b826b3a1ae02877c430f19a2276690b74",
+  "reviewed": "2026-12-30",
+  "play": "https://starknightt.github.io/operation-ironhold/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "WASD move, mouse look, left click fire, right click aim, R reload, 1-4 weapons, Esc pause (README).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

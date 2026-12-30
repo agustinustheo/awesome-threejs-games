@@ -1,0 +1,25 @@
+{
+  "slug": "mini-racing",
+  "title": "Mini Racing",
+  "summary": "Top-down 3D racer: toy cars, boats, tanks and helicopters race through nine rooms of a house, up to 16 players in the browser.",
+  "kind": "threejs",
+  "genre": "racing",
+  "author": "jhammant",
+  "repo": "jhammant/miniracing",
+  "commit": "7bc5246b0b331aedac83110021d8944fb861fc1c",
+  "reviewed": "2026-12-30",
+  "play": "https://miniracing.hammantlabs.com",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Arrow keys or WASD to steer and accelerate, Space for power-ups, on-screen pads on phones.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

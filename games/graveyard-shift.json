@@ -1,0 +1,25 @@
+{
+  "slug": "graveyard-shift",
+  "title": "Graveyard Shift",
+  "summary": "Round-based zombie shooter at a diner and gas station: earn points, buy weapons and survive rising rounds until you die.",
+  "kind": "threejs",
+  "genre": "shooter",
+  "author": "ethanplusai",
+  "repo": "ethanplusai/zombies",
+  "commit": "4bc991d2a11b036df6a9e81baac0fc7d8d16972c",
+  "reviewed": "2026-12-30",
+  "play": "https://zombies.ethanplus.ai/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse and keyboard on desktop; touch controls on phones (README).",
+  "notice": "Collects usage statistics",
+  "ours": false,
+  "image": null
+}

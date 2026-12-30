@@ -1,0 +1,25 @@
+{
+  "slug": "protocol-91-chapter-1",
+  "title": "Protocol '91 (Chapter 1)",
+  "summary": "First-person bunker survival puzzle: explore a shelter, hack terminals and fight drones.",
+  "kind": "threejs",
+  "genre": "survival",
+  "author": "davidjendreizak",
+  "repo": "davidjendreizak/Protocol-91",
+  "commit": "3ae256223925cd61886f96da9a351495d8b7d863",
+  "reviewed": "2026-12-30",
+  "play": "https://protocol91.davjzk.com",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "WASD move, Space jump, C or Ctrl crouch, E interact, left click fire or grav-lift, right click aim, Tab radial menu (README).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

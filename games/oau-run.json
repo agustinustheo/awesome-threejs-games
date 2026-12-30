@@ -1,0 +1,25 @@
+{
+  "slug": "oau-run",
+  "title": "OAU Run",
+  "summary": "Arcade driving from the OAU main gate to the Students' Union; chasers cost CGPA when they catch you, and reaching the end graduates you.",
+  "kind": "threejs",
+  "genre": "racing",
+  "author": "Ferousco-dev",
+  "repo": "Ferousco-dev/oau-gate-3d-assets",
+  "commit": "03a403faeb0ad0b3e95ac7b351965b4c85e9d9c5",
+  "reviewed": "2026-12-30",
+  "play": "https://oau-run.vercel.app/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": true,
+  "ai": false,
+  "controls": "",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

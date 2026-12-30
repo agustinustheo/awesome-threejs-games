@@ -1,0 +1,25 @@
+{
+  "slug": "wargame",
+  "title": "WARGAME",
+  "summary": "Real-time strategy skirmish against three AI commanders on a procedural map: build a base, raise an army, destroy every enemy structure.",
+  "kind": "threejs",
+  "genre": "strategy",
+  "author": "amir9480",
+  "repo": "amir9480/wargame",
+  "commit": "c8a3a2179d1d67ab5a4802369da4c271fede5a6a",
+  "reviewed": "2026-12-30",
+  "play": "https://amir9480.github.io/wargame",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Browser keyboard and mouse for commanding units; F11 for fullscreen.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

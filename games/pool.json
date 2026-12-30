@@ -1,0 +1,25 @@
+{
+  "slug": "pool",
+  "title": "Pool",
+  "summary": "Browser 3D pool where the balls are flags, colors or fruit; includes an AI opponent, rack timer and a win when the rack is cleared.",
+  "kind": "threejs",
+  "genre": "sports",
+  "author": "bunlongheng",
+  "repo": "bunlongheng/pool",
+  "commit": "9a8deb69127f21f04cc5ac9afe97de1f057bb8f7",
+  "reviewed": "2026-12-30",
+  "play": "https://pool-bheng.vercel.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "Code MIT; flag image origin not verified",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Drag back from the cue ball to aim and set power, release to shoot; mouse or touch drag",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

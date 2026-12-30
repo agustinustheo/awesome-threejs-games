@@ -1,0 +1,25 @@
+{
+  "slug": "snack-hole",
+  "title": "Snack Hole",
+  "summary": "Steer a hole through a low-poly city, swallowing smaller props to grow. Timed rounds and map goals drive progression.",
+  "kind": "threejs",
+  "genre": "arcade",
+  "author": "SamadiPour",
+  "repo": "SamadiPour/snack-hole-game",
+  "commit": "2f1e5699eb08e19b6e6b76ab1e28055c9295a27b",
+  "reviewed": "2026-12-30",
+  "play": "https://samadipour.github.io/snack-hole-game/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse steer, or WASD and arrows. Space dashes. Touch is a drag anywhere, and gamepads work.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

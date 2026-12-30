@@ -1,0 +1,25 @@
+{
+  "slug": "hollowmere",
+  "title": "Hollowmere",
+  "summary": "Isometric Three.js action RPG slice: melee or ranged character, parry a boss, win by defeating the Barrow Knight.",
+  "kind": "threejs",
+  "genre": "rpg",
+  "author": "euuuuuuan",
+  "repo": "euuuuuuan/hollowmere-public",
+  "commit": "c6660c636e8071d2e219894835475857b1c3c405",
+  "reviewed": "2026-12-30",
+  "play": "https://hollowmere-two.vercel.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "Apache-2.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Keyboard keydown and keyup, plus an on-screen move zone for touch; melee or ranged character.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

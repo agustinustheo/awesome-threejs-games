@@ -1,0 +1,25 @@
+{
+  "slug": "skyfall-protocol",
+  "title": "Skyfall Protocol",
+  "summary": "Browser air-combat game over a 3D Lyon: seven jets, a four-act campaign and free flight, with cannon, missiles and bombs.",
+  "kind": "threejs",
+  "genre": "action",
+  "author": "a7ul",
+  "repo": "a7ul/skyfall",
+  "commit": "1f242bd4b8ca3b5e4e2e95e22a7640652ba82972",
+  "reviewed": "2026-12-30",
+  "play": "https://a7ul.github.io/skyfall",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": null,
+  "assets": "Aircraft CC BY-NC-SA 4.0 (noncommercial); city photomesh French Open Licence 2.0; OSM data; HDRI from Poly Haven.",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Keyboard and mouse (see the keydown handler in src/app/main.js).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "raphael-drive",
+  "title": "Raphael Drive",
+  "summary": "Neon night-city driving game: free roam, checkpoint races, drift challenges and police chases, with scores and a local leaderboard.",
+  "kind": "threejs",
+  "genre": "racing",
+  "author": "raphaelaxiom",
+  "repo": "raphaelaxiom/raphael-drive",
+  "commit": "f29b33e3c481bb85ef690c6f969bef4a21af3b47",
+  "reviewed": "2026-12-30",
+  "play": "https://raphael-drive.vercel.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "W A S D or arrows to drive, Space drift, Shift nitro, C camera, H horn, R respawn, Esc pause. Keys are remappable in Settings.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

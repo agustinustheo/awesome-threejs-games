@@ -1,0 +1,25 @@
+{
+  "slug": "ocean-drive",
+  "title": "Ocean Drive",
+  "summary": "First-person Three.js walk and drive along a sunrise Miami Beach street, plus a timed 'demo day' server-room mission.",
+  "kind": "threejs",
+  "genre": "sandbox",
+  "author": "StarKnightt",
+  "repo": "StarKnightt/ocean-drive",
+  "commit": "bc9b2607d3c69a160727c980fe99fbeb1eaeb3d8",
+  "reviewed": "2026-12-30",
+  "play": "https://starknightt.github.io/ocean-drive/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "Cars are modelled for the project. Mixamo people and animations come from Adobe's service. Two Poly Haven CC0 normal maps are used (README).",
+  "fanMade": false,
+  "ai": false,
+  "controls": "W A S D walk or drive, Shift, E to get in or out, Space jump or handbrake, C camera, Q radio, 1 to 0 fast travel",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

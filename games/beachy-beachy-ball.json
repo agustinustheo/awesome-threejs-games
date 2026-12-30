@@ -1,0 +1,25 @@
+{
+  "slug": "beachy-beachy-ball",
+  "title": "Beachy Beachy Ball",
+  "summary": "Roll a beach ball through block levels to reach the star as fast as you can; best times are saved locally in the browser.",
+  "kind": "threejs",
+  "genre": "arcade",
+  "author": "michaelkolesidis",
+  "repo": "michaelkolesidis/beachy-beachy-ball",
+  "commit": "1deb797f478794d6e9c336a4cad741b4afd8b160",
+  "reviewed": "2026-12-30",
+  "play": "https://beachybeachyball.michaelkolesidis.com",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "AGPL-3.0",
+  "assets": "README says Creative Commons, public domain, or made by the author",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD or arrows to move, Space to jump, R restart, M mute (README)",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

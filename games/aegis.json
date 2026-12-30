@@ -1,0 +1,25 @@
+{
+  "slug": "aegis",
+  "title": "AEGIS",
+  "summary": "Flight and combat in powered armor over a destructible city; the Invasion mode is won by clearing relays and closing a rift.",
+  "kind": "threejs",
+  "genre": "action",
+  "author": "Mnilax",
+  "repo": "Mnilax/aegis",
+  "commit": "25d61f1164977eeb1739b3f65f5efcb68875e3c7",
+  "reviewed": "2026-12-30",
+  "play": "https://aegis.mnimiy.com",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "AEGIS Attribution License 1.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "W+Shift launches from the tower; H in the hangar shows controls. Touch input is handled in main.js.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

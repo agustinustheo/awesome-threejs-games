@@ -1,0 +1,25 @@
+{
+  "slug": "saber",
+  "title": "saber",
+  "summary": "Browser lightsaber simulator: deflect incoming blaster bolts with your saber, lose hearts on hits, and get a game over at zero.",
+  "kind": "threejs",
+  "genre": "action",
+  "author": "hjunhuh",
+  "repo": "hjunhuh/saber",
+  "commit": "ea87e77359493f817141c2bb9eebffbae724de42",
+  "reviewed": "2026-12-30",
+  "play": "https://saber.fleet.im",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "MIT code; no asset files beyond favicon",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Space toggles the saber; mouse click; keyboard; optional webcam hand tracking or Arduino",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

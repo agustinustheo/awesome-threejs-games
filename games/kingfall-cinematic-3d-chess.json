@@ -1,0 +1,25 @@
+{
+  "slug": "kingfall-cinematic-3d-chess",
+  "title": "Kingfall: Cinematic 3D Chess",
+  "summary": "3D chess in the browser with full rules, an AI opponent in a Web Worker, and online games joined by game ID.",
+  "kind": "threejs",
+  "genre": "board",
+  "author": "algovaultai",
+  "repo": "algovaultai/kingfall-chess",
+  "commit": "66f31a8148b8e32465003f2bd106c44984f681b3",
+  "reviewed": "2026-12-30",
+  "play": "https://algovaultai.github.io/kingfall-chess/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": "MIT",
+  "assets": "Code MIT; README says all pieces and sounds are generated in code",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Click a piece, then a target square; play the computer or join online by game ID",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

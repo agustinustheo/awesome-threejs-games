@@ -1,0 +1,25 @@
+{
+  "slug": "pc-building-simulator",
+  "title": "pc-building-simulator",
+  "summary": "Browser game that teaches PC assembly in six tiers, from empty case to first boot, with scored examinations.",
+  "kind": "threejs",
+  "genre": "educational",
+  "author": "BouazizFortas95",
+  "repo": "BouazizFortas95/pc-building-simulator",
+  "commit": "6742b68534c57f95792ae0ad01be356b645ac719",
+  "reviewed": "2026-12-30",
+  "play": "https://bouazizfortas95.github.io/pc-building-simulator/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Pointer and UI menus on a 3D case (details not fully checked)",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

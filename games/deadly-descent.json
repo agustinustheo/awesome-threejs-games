@@ -1,0 +1,25 @@
+{
+  "slug": "deadly-descent",
+  "title": "Deadly Descent",
+  "summary": "Open-world 3D driving game with cars, police chases, a helicopter and a plane, played in the browser.",
+  "kind": "threejs",
+  "genre": "racing",
+  "author": "abdulrehmanzahid160",
+  "repo": "abdulrehmanzahid160/deadly-descent",
+  "commit": "e303ae05410679a5983fd20dcd7a435693501676",
+  "reviewed": "2026-12-30",
+  "play": "https://deadly-descent.vercel.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "Code MIT; car and people models credited to Sketchfab and Three.js example authors (CC-BY per credits files)",
+  "fanMade": true,
+  "ai": false,
+  "controls": "WASD drive or walk, Space handbrake or jump, F get in or out, C camera, M map, P pause, touch controls on phones",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

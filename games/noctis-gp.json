@@ -1,0 +1,25 @@
+{
+  "slug": "noctis-gp",
+  "title": "NOCTIS GP",
+  "summary": "Lunar night grand prix: eight maglev cars, three laps, power-ups and catch-up rival pace. Runs in the browser and on phones.",
+  "kind": "threejs",
+  "genre": "racing",
+  "author": "zhameersheraz",
+  "repo": "zhameersheraz/Noctis-GP",
+  "commit": "b665f134b3d01d27d70ab7d44202718d30f3e302",
+  "reviewed": "2026-12-30",
+  "play": "https://zhameersheraz.github.io/Noctis-GP/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD or arrows drive; Q, E, R, Shift and Space are bound in src/main.ts (mapping not fully read).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

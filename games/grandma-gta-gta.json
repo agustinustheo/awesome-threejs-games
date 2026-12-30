@@ -1,0 +1,25 @@
+{
+  "slug": "grandma-gta-gta",
+  "title": "Grandma GTA (老奶奶 GTA)",
+  "summary": "Browser open world in rural Taiwan: a 72-year-old grandma does missions, dance and carjack side games, and runs from police.",
+  "kind": "threejs",
+  "genre": "adventure",
+  "author": "andyhuo520",
+  "repo": "andyhuo520/grandma-gta",
+  "commit": "dbf0dc568b7d332d444694a899d8986e693fc8d8",
+  "reviewed": "2026-12-30",
+  "play": "https://andyhuo520.github.io/grandma-gta/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": true,
+  "ai": true,
+  "controls": "WASD move, Shift run, E interact, F carjack or leave a vehicle, W/S throttle, A/D steer, Space brake or horn, R change radio (README).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

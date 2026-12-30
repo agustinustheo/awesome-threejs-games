@@ -1,0 +1,25 @@
+{
+  "slug": "3d-ball-maze",
+  "title": "3D-Ball-Maze",
+  "summary": "Roll a ball through procedurally generated 3D mazes with Box2D physics; each exit reached makes the next maze bigger.",
+  "kind": "threejs",
+  "genre": "puzzle",
+  "author": "IsaacOlmstead",
+  "repo": "IsaacOlmstead/3D-Ball-Maze",
+  "commit": "51e3ebb047df7289652c90e3aa95f4f95eb5c24e",
+  "reviewed": "2026-12-30",
+  "play": "https://isaacolmstead.github.io/3D-Ball-Maze/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "Unlicense",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Arrow keys, WASD or hjkl to roll the ball; F for fullscreen.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

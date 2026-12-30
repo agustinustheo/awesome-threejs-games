@@ -1,0 +1,25 @@
+{
+  "slug": "park-shift",
+  "title": "PARK / SHIFT",
+  "summary": "Procedural 3D parking simulator with three cars and six challenges, scored with stars and local personal bests.",
+  "kind": "threejs",
+  "genre": "simulation",
+  "author": "andreashxc",
+  "repo": "andreashxc/park-shift-game",
+  "commit": "042cc6caf5ad153dbc470cf318f35bddb5962ff2",
+  "reviewed": "2026-12-30",
+  "play": "https://andreashxc.github.io/park-shift-game/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "Apache-2.0",
+  "assets": "Apache-2.0 code; project-generated art and sound per README; Manrope OFL font",
+  "fanMade": false,
+  "ai": false,
+  "controls": "W/S or arrows accelerate and brake, A/D steer, keyboard, touch buttons or gamepad",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "bogotown",
+  "title": "Bogotown",
+  "summary": "Walk, drive or fly through a 3D Bogotá; take missions that can fail, and a wanted level can get you caught. Rooms with friends.",
+  "kind": "threejs",
+  "genre": "sandbox",
+  "author": "juliannunezbarrero",
+  "repo": "juliannunezbarrero/bogotown",
+  "commit": "a9717f8c9bbb611c8793b37cdd2dc238a3fb2f50",
+  "reviewed": "2026-12-30",
+  "play": "https://bogo.town",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": true,
+  "ai": false,
+  "controls": "W A S D walk or drive, Shift run, Space jump or brake, E interact, G map, Esc pause (README).",
+  "notice": "Collects usage statistics",
+  "ours": false,
+  "image": null
+}

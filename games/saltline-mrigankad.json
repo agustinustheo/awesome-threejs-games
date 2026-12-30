@@ -1,0 +1,25 @@
+{
+  "slug": "saltline-mrigankad",
+  "title": "Saltline",
+  "summary": "Cel-shaded island racing game: four cars, three tracks, five rivals and a three-race Island Cup to win.",
+  "kind": "threejs",
+  "genre": "racing",
+  "author": "mrigankad",
+  "repo": "mrigankad/saltline",
+  "commit": "1ec73a93b18b8cf470c4c7a427a9e779fdafbe11",
+  "reviewed": "2026-12-30",
+  "play": "https://mrigankad.github.io/saltline/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Arrows or WASD to steer and accelerate, Space drift, Shift boost, C camera, R back to road, Esc or P pause.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

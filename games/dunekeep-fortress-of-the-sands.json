@@ -1,0 +1,25 @@
+{
+  "slug": "dunekeep-fortress-of-the-sands",
+  "title": "Dunekeep: Fortress of the Sands",
+  "summary": "Browser castle-building strategy with a six-mission campaign, production chains, walls, garrisons and siege waves.",
+  "kind": "threejs",
+  "genre": "strategy",
+  "author": "andreashxc",
+  "repo": "andreashxc/dunekeep-rts",
+  "commit": "4a3eb114bb389c124f4d6112794c88ec5721ba92",
+  "reviewed": "2026-12-30",
+  "play": "https://andreashxc.github.io/dunekeep-rts/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "Apache-2.0",
+  "assets": "Apache-2.0 code; Kenney and Quaternius CC0; Manrope SIL OFL; procedural art",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse or touch to select, build and command; camera rotate and zoom; pause and planning mode",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

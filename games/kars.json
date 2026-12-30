@@ -1,0 +1,25 @@
+{
+  "slug": "kars",
+  "title": "Kars",
+  "summary": "Survival driving game: steer with the arrow keys, reach gas stops to refuel, and avoid trees before fuel or the timer runs out.",
+  "kind": "threejs",
+  "genre": "survival",
+  "author": "alvinwan",
+  "repo": "alvinwan/kars",
+  "commit": "6df2eaf366907984030dd9bcfc1306de4474df5a",
+  "reviewed": "2026-12-30",
+  "play": "https://alvinwan.com/kars",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "Apache-2.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Arrow keys: up/down accelerate or reverse, left/right steer.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

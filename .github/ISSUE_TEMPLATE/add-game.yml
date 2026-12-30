@@ -1,0 +1,41 @@
+name: Add a game
+description: Your own game, or one you found
+title: 'Add: '
+labels: [new game]
+body:
+  - type: input
+    id: repo
+    attributes: { label: Repository, description: The address on GitHub, placeholder: 'https://github.com/you/your-game' }
+    validations: { required: true }
+  - type: input
+    id: play
+    attributes: { label: Where to play, description: 'The page with the game. Leave empty if it has to be built.', placeholder: 'https://' }
+  - type: input
+    id: title
+    attributes: { label: Name of the game }
+    validations: { required: true }
+  - type: input
+    id: summary
+    attributes: { label: What do you do in it?, description: One plain sentence of at most 140 characters. }
+    validations: { required: true }
+  - type: input
+    id: controls
+    attributes: { label: Controls, placeholder: 'WASD, mouse, Space' }
+  - type: checkboxes
+    id: facts
+    attributes:
+      label: What fits?
+      options:
+        - label: I made this game
+        - label: It has multiplayer
+        - label: It works on a touch screen
+        - label: An AI model wrote much of it
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: The rules
+      options:
+        - { label: 'It is a game that can be played today, not a demo or an engine', required: true }
+        - { label: 'The source is in the repository and is not obfuscated', required: true }
+        - { label: 'It has no wallets, miners, gambling for money or password collecting', required: true }
+        - { label: 'It has no files taken from a commercial game', required: true }

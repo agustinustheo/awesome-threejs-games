@@ -1,0 +1,26 @@
+{
+  "slug": "skytail",
+  "title": "Skytail",
+  "summary": "Endless flight game in three.js and TypeScript: collect stars, dodge bombs, keep energy up. Browser, plus native macOS and Xbox builds.",
+  "kind": "threejs",
+  "genre": "arcade",
+  "author": "geastack",
+  "repo": "geastack/skytail",
+  "commit": "c6de83f1b85c6f1d888c23e67d3a6ad99aa0b0e0",
+  "reviewed": "2026-12-30",
+  "play": "https://skytail.coyotiv.com",
+  "platforms": [
+    "browser",
+    "macos"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse, arrow keys or WASD, or gamepad left stick to steer; Space or Enter to start; F for barrel roll",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

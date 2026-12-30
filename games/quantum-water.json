@@ -1,0 +1,25 @@
+{
+  "slug": "quantum-water",
+  "title": "Quantum Water",
+  "summary": "3D educational game: pick pump times for the cheapest electricity bill, then watch a simulated Grover search. English and Arabic.",
+  "kind": "threejs",
+  "genre": "educational",
+  "author": "HasanBGit",
+  "repo": "HasanBGit/quantum-water-game-arcade",
+  "commit": "981e90667c4c20fc0e1f2207a2ea534f0eecdcaa",
+  "reviewed": "2026-12-30",
+  "play": "https://quantumwater.hsnb.site/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "Poly Haven models and HDRIs CC0; fonts SIL OFL; sound made in the browser.",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Arrow keys or WASD walk, E or Space or tap to switch a slot, E near helpers to talk, O overview, M sound (README).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "chess-3d",
+  "title": "Chess 3D",
+  "summary": "Chess against a minimax AI in a web worker, rendered in 3D with Three.js. Checkmate ends the game.",
+  "kind": "threejs",
+  "genre": "board",
+  "author": "Terminats",
+  "repo": "Terminats/chess-3d",
+  "commit": "7099a73a5ed5e4eef49ef5c39e5004451b0ab1d8",
+  "reviewed": "2026-12-30",
+  "play": "https://chess-3d-mja9.vercel.app/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse clicks on the board; Start Game and Restart buttons.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

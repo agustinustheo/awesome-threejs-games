@@ -1,0 +1,25 @@
+{
+  "slug": "neon-arena",
+  "title": "Neón Arena",
+  "summary": "3D browser arena shooter with neon robots. Play against AI bots or up to 8 online players; first to the kill goal wins.",
+  "kind": "threejs",
+  "genre": "shooter",
+  "author": "Byjuanga",
+  "repo": "Byjuanga/Neon-arena",
+  "commit": "ceebbb81310d3c94269bd5279224bb4f7a07b5e6",
+  "reviewed": "2026-12-30",
+  "play": "https://byjuanga.github.io/Neon-arena/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": "MIT",
+  "assets": "Sounds generated in the browser (README); no model or texture files outside the repo seen",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD or arrows move, mouse aims, click fires, Shift or Space dashes, Tab scoreboard, T chat, 1-6 emotes (README).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

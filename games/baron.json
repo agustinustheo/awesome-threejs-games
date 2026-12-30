@@ -1,0 +1,25 @@
+{
+  "slug": "baron",
+  "title": "Baron",
+  "summary": "Cartoon biplane flight game: take off, fly cross-country and skywriting missions, and land for medals over a generated world.",
+  "kind": "threejs",
+  "genre": "simulation",
+  "author": "dai-studio",
+  "repo": "dai-studio/ex-baron",
+  "commit": "6446159fea6cce3a685321d9499040d4e6f0e8ff",
+  "reviewed": "2026-12-30",
+  "play": "https://baron.by.dai.studio",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "BSD-2-Clause",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Keyboard (arrow keys, Space, H and Esc in menus), gamepad, and touch controls with an on-screen button.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

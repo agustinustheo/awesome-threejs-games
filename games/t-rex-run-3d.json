@@ -1,0 +1,25 @@
+{
+  "slug": "t-rex-run-3d",
+  "title": "T-Rex Run 3D",
+  "summary": "Endless runner: jump and duck over obstacles in a voxel 3D desert, with a running score and a best score kept locally.",
+  "kind": "threejs",
+  "genre": "arcade",
+  "author": "Priler",
+  "repo": "Priler/dino3d",
+  "commit": "5b0a0903d0f5c1cd7c4a7dd325d06b175a0b3d3b",
+  "reviewed": "2026-12-30",
+  "play": "https://priler.github.io/dino3d/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "GPL-3.0",
+  "assets": "not stated",
+  "fanMade": true,
+  "ai": false,
+  "controls": "Space, Arrow Up or W to jump, and Arrow Down, S or Ctrl to duck (per the README).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

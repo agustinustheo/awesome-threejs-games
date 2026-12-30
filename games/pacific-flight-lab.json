@@ -1,0 +1,25 @@
+{
+  "slug": "pacific-flight-lab",
+  "title": "Pacific Flight Lab",
+  "summary": "WW2 Pacific air combat in the browser: fly dive and torpedo bombers and fighters in missions, with a two-player carrier battle.",
+  "kind": "threejs",
+  "genre": "simulation",
+  "author": "romeo1397",
+  "repo": "romeo1397/pacific-flight-lab",
+  "commit": "2e1e460131e8125b96b4fdb3f30796bf20386fa8",
+  "reviewed": "2026-12-30",
+  "play": "https://pacific-flight-lab.pages.dev",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "MIT",
+  "assets": "Artwork CC BY 4.0 (LICENSE-ASSETS.md); six aircraft models CC BY-SA 3.0 (NOTICE.md)",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse aim with an instructor assist; throttle, flaps, gear and dive brakes on keys (README).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

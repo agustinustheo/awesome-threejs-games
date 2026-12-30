@@ -1,0 +1,25 @@
+{
+  "slug": "stardust-isles",
+  "title": "Stardust Isles",
+  "summary": "Cozy exploration game on procedural islands: gather 20 star shards to relight a lighthouse, with combat, fishing and NPC quests.",
+  "kind": "threejs",
+  "genre": "adventure",
+  "author": "Danzer1xxxxChan",
+  "repo": "Danzer1xxxxChan/Stardust_Isles",
+  "commit": "2c9473042be8a487e24bc4b3410b734444fa2b03",
+  "reviewed": "2026-12-30",
+  "play": "https://game.danzechen.world/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "No image, model or audio files; everything is generated in code (README)",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD or arrow keys to move, plus the game's keyboard actions (README)",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

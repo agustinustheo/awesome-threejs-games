@@ -1,0 +1,25 @@
+{
+  "slug": "nations-reforged",
+  "title": "Nations Reforged",
+  "summary": "Historical 3D real-time strategy in the browser: build cities, trade, and command armies, with skirmish and online multiplayer.",
+  "kind": "threejs",
+  "genre": "strategy",
+  "author": "DandanITman",
+  "repo": "DandanITman/Nations-Reforged",
+  "commit": "b64843925ccb84c52a61451b8a31432c6eccad34",
+  "reviewed": "2026-12-30",
+  "play": "https://dandanitman.github.io/Nations-Reforged/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse and keyboard, on a desktop browser (README).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

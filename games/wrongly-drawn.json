@@ -1,0 +1,30 @@
+{
+  "slug": "wrongly-drawn",
+  "title": "Wrongly Drawn (错画之城)",
+  "summary": "Third-person action-puzzle in the browser: repaint monsters instead of killing them, using paint and stickers.",
+  "kind": "threejs",
+  "genre": "puzzle",
+  "author": "IDKhow2do",
+  "repo": "IDKhow2do/WronglyDrawn",
+  "commit": "80164a111ad21e3fc9904ad740d468babca48363",
+  "reviewed": "2026-12-30",
+  "play": "https://wrongdraw.maequeen.top/",
+  "platforms": [
+    "browser",
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "assets": "Code PolyForm Noncommercial 1.0.0. Own art, models, story: all rights reserved, reuse needs written permission (LICENSE-ASSETS.md).",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Keyboard and mouse on desktop; touch in mobile builds.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

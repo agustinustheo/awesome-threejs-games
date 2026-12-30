@@ -1,0 +1,25 @@
+{
+  "slug": "regolith-the-silence-at-anaxagoras",
+  "title": "REGOLITH: The Silence at Anaxagoras",
+  "summary": "Drive a six-wheel lunar rover across a generated crater floor, drill samples and finish five survey missions.",
+  "kind": "threejs",
+  "genre": "simulation",
+  "author": "winchxyz",
+  "repo": "winchxyz/moon-rover",
+  "commit": "f5f25ba6bf7477c612b408b265c9275a4fd1200d",
+  "reviewed": "2026-12-30",
+  "play": "https://winchxyz.github.io/moon-rover/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "W/S throttle and reverse, A/D steer, Space brake, G radar, R arm, LMB drill, Tab codex (README).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

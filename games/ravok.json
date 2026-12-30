@@ -1,0 +1,25 @@
+{
+  "slug": "ravok",
+  "title": "Ravok",
+  "summary": "Browser shooter with bots, team deathmatch rounds, a battleground mode and optional online rooms.",
+  "kind": "threejs",
+  "genre": "shooter",
+  "author": "mshaheerz",
+  "repo": "mshaheerz/ravok",
+  "commit": "9258366ce3626312e8988895cf350162b8b00871",
+  "reviewed": "2026-12-30",
+  "play": "https://fpp-tpp-shooter-starter.vercel.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "Apache-2.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Keyboard and mouse (InputManager keydown and mousedown); README has a section on playing on a phone.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

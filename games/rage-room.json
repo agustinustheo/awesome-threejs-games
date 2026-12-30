@@ -1,0 +1,25 @@
+{
+  "slug": "rage-room",
+  "title": "Rage Room",
+  "summary": "First-person apartment sandbox: spray, smash and rewind with six tools. The Christmas Edition adds a fire and a boxing duel.",
+  "kind": "threejs",
+  "genre": "sandbox",
+  "author": "LinusKon",
+  "repo": "LinusKon/rage-room",
+  "commit": "dc4cc4891641d15427f45129db65f98e18269417",
+  "reviewed": "2026-12-30",
+  "play": "https://linuskon.github.io/rage-room/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": true,
+  "ai": true,
+  "controls": "WASD move, mouse look, click to use tool, Q or 1-6 to choose tool, E for doors, Esc menu.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

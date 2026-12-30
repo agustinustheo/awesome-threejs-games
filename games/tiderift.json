@@ -1,0 +1,25 @@
+{
+  "slug": "tiderift",
+  "title": "Tiderift",
+  "summary": "Browser voxel survival sandbox: creative and survival modes, crafting, mob combat, a dragon boss to defeat, and optional LAN multiplayer.",
+  "kind": "threejs",
+  "genre": "sandbox",
+  "author": "illagerCPR",
+  "repo": "illagerCPR/Tiderift",
+  "commit": "d538abf921acd24462db3d1687333562eda73289",
+  "reviewed": "2026-12-30",
+  "play": "https://www.illageraris.dpdns.org/Tiderift/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": "AGPL-3.0",
+  "assets": "not stated",
+  "fanMade": true,
+  "ai": false,
+  "controls": "Keyboard and mouse (keydown handler in src/player/Game.js); see README for mode and control details.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

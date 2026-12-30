@@ -1,0 +1,25 @@
+{
+  "slug": "ashworth-station-subway-outbreak",
+  "title": "ASHWORTH STATION: Subway Outbreak",
+  "summary": "Zombie survival FPS: hold a subway platform through 15 waves, track kills and a best-run score, or lose and try again.",
+  "kind": "threejs",
+  "genre": "shooter",
+  "author": "AUAggy",
+  "repo": "AUAggy/ashworth-station",
+  "commit": "1c4ccbd0faa0e8d5e92d807b98df26469f2a8861",
+  "reviewed": "2026-12-30",
+  "play": "https://auaggy.github.io/ashworth-station/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Mouse look with pointer lock and keyboard; touch controls on phones.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

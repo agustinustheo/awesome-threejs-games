@@ -1,0 +1,25 @@
+{
+  "slug": "synth-blast",
+  "title": "SYNTH BLAST",
+  "summary": "Retro tank shooter in Three.js: shoot enemies, run over yellow pads to clear each level, and collect ammo.",
+  "kind": "threejs",
+  "genre": "shooter",
+  "author": "brianrisk",
+  "repo": "brianrisk/SYNTHBLAST-threejs-game",
+  "commit": "69259d57f9bb4f18e8b903cc83a1642cd3e1c69b",
+  "reviewed": "2026-12-30",
+  "play": "https://synthblast.com",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "Apache-2.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Keyboard (keydown/keyup handlers), mouse and touch",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

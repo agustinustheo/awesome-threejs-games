@@ -1,0 +1,25 @@
+{
+  "slug": "astray",
+  "title": "Astray",
+  "summary": "Maze game: steer a ball through a physics-based 3D maze with arrow keys and find the exit to advance through levels.",
+  "kind": "threejs",
+  "genre": "puzzle",
+  "author": "wwwtyro",
+  "repo": "wwwtyro/Astray",
+  "commit": "d3c4f61f2cbbe35752fbfa205f85a41d7f9fe0f0",
+  "reviewed": "2026-12-30",
+  "play": "https://wwwtyro.github.io/Astray/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "Unlicense",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Arrow keys or h, j, k, l to move the ball; hold I for instructions.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

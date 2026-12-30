@@ -1,0 +1,25 @@
+{
+  "slug": "lycius",
+  "title": "Lycius",
+  "summary": "Browser real-time strategy: build cities, advance through eight ages, fight on land, sea and air against AI or online players.",
+  "kind": "threejs",
+  "genre": "strategy",
+  "author": "fazilaltinel",
+  "repo": "fazilaltinel/lycius",
+  "commit": "2d4030e61ada276127436b2fc14703a4ddb30161",
+  "reviewed": "2026-12-30",
+  "play": "https://lycius.io",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": "AGPL-3.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Not documented in the README; mouse and keyboard handlers are in src/main.ts.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

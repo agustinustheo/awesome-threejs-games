@@ -1,0 +1,25 @@
+{
+  "slug": "paletterider",
+  "title": "PaletteRider",
+  "summary": "Bicycle rides through 3D cities built from famous paintings: collect items and deliver them against a timer, with a score.",
+  "kind": "threejs",
+  "genre": "arcade",
+  "author": "Aashishgtbit",
+  "repo": "Aashishgtbit/PaletteRider",
+  "commit": "e3da0a8338a4420e449f1ef2a8881fca8e58e94e",
+  "reviewed": "2026-12-30",
+  "play": "https://aashishgtbit.github.io/PaletteRider/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": null,
+  "assets": "not stated in the README; terrain from OpenStreetMap and elevation data per README.",
+  "fanMade": false,
+  "ai": false,
+  "controls": "W/S to go faster or stop, thumb stick on phones (README controls table).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

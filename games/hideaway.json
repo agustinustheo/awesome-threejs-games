@@ -1,0 +1,25 @@
+{
+  "slug": "hideaway",
+  "title": "HIDEAWAY",
+  "summary": "Browser prop hunt: build a voxel disguise, hide in a house and garden, and evade hunters with guns over timed rounds. Three.js.",
+  "kind": "threejs",
+  "genre": "shooter",
+  "author": "Homie-Wu",
+  "repo": "Homie-Wu/hideaway",
+  "commit": "03d66cf1865a73e8f4db26c27495209f5422afa9",
+  "reviewed": "2026-12-30",
+  "play": "https://homie-wu.github.io/hideaway/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "Voxel models built in code; no licence stated for hunter-kit.blend.",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD move, Shift sprint, Space jump, V camera, Tab voxel editor, Ctrl crouch or aim, mouse fire, R reload, Esc pause (README).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

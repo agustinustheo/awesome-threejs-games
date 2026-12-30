@@ -1,0 +1,25 @@
+{
+  "slug": "temple-rumble",
+  "title": "Temple Rumble",
+  "summary": "Quick-reflex survival: move into safe zones as pillars close in. Top three times go to a Firebase leaderboard.",
+  "kind": "threejs",
+  "genre": "survival",
+  "author": "dammafra",
+  "repo": "dammafra/temple-rumble",
+  "commit": "1f39c09b447ed44e5bf504e4c440ae80a9771413",
+  "reviewed": "2026-12-30",
+  "play": "https://templerumble.dammafra.dev",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "AGPL-3.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Keyboard keys via keydrown, or an on-screen joystick via nipplejs.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

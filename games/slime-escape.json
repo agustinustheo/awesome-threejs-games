@@ -1,0 +1,25 @@
+{
+  "slug": "slime-escape",
+  "title": "Slime Escape",
+  "summary": "Survival arena shooter: survive escalating slime waves and a boss, with an optional online public arena.",
+  "kind": "threejs",
+  "genre": "survival",
+  "author": "alxdos",
+  "repo": "alxdos/slime-escape",
+  "commit": "f1cdbb1dc226aaf6442508261f919545bb439b3e",
+  "reviewed": "2026-12-30",
+  "play": "https://slimeescape.com",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "MIT",
+  "assets": "Code MIT; art, characters and name reserved to the author per README",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Keyboard (keydown and keyup) and mouse (mousedown) input; mobile input module present",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

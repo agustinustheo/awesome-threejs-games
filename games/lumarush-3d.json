@@ -1,0 +1,27 @@
+{
+  "slug": "lumarush-3d",
+  "title": "LumaRush 3D",
+  "summary": "Three.js arcade racer with laps, finish times, ghost laps, split-screen and LAN multiplayer.",
+  "kind": "threejs",
+  "genre": "racing",
+  "author": "LucasValeQueiroz",
+  "repo": "LucasValeQueiroz/lumarush-3d",
+  "commit": "8ea28d14512f315b24a3bb314172623a5b64f9f2",
+  "reviewed": "2026-12-30",
+  "play": "https://lucasvalequeiroz.github.io/lumarush-3d/",
+  "platforms": [
+    "browser",
+    "windows",
+    "android"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Keyboard, gamepad and touch; split-screen for two players (README).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

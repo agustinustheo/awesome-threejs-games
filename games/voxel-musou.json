@@ -1,0 +1,25 @@
+{
+  "slug": "voxel-musou",
+  "title": "Voxel Musou",
+  "summary": "Voxel Dynasty Warriors-style action game: story chapters and ranked trials with combos, defeat conditions and rank results.",
+  "kind": "threejs",
+  "genre": "action",
+  "author": "mike007jd",
+  "repo": "mike007jd/voxel-musou",
+  "commit": "aba5fb8f43b713e88e8ac3a3105e48f01941dc7f",
+  "reviewed": "2026-12-30",
+  "play": "https://voxel-musou.vercel.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Keyboard and mouse: attack and charge keys, K or right click to aim (README controls)",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "poly-city-racer-turbo",
+  "title": "Poly City Racer: Turbo",
+  "summary": "Neon city 3D racer against three AI cars over three laps, with nitro and drift; crossing the line first wins.",
+  "kind": "threejs",
+  "genre": "racing",
+  "author": "bhanu2006-24",
+  "repo": "bhanu2006-24/racing-game",
+  "commit": "efe887637053099cf15d9c03f3c3348c82c48e5e",
+  "reviewed": "2026-12-30",
+  "play": "https://bhanu2006-24.github.io/racing-game/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "Code MIT; no model files in repo; screenshot images not licensed separately",
+  "fanMade": false,
+  "ai": false,
+  "controls": "W/A/S/D or arrows drive, Shift nitro, Space brake, R reset car",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

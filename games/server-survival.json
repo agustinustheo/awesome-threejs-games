@@ -1,0 +1,25 @@
+{
+  "slug": "server-survival",
+  "title": "Server Survival",
+  "summary": "3D simulation game: build and scale cloud infrastructure, survive traffic and DDoS spikes, and keep budget and reputation above zero.",
+  "kind": "threejs",
+  "genre": "strategy",
+  "author": "pshenok",
+  "repo": "pshenok/server-survival",
+  "commit": "26f4f62a28de49950150696f85f7381c2e3b07e9",
+  "reviewed": "2026-12-30",
+  "play": "https://pshenok.github.io/server-survival/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse and mouse wheel; modes Survival, Campaign, Sandbox",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

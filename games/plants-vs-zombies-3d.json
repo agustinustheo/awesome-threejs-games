@@ -1,0 +1,25 @@
+{
+  "slug": "plants-vs-zombies-3d",
+  "title": "Plants vs. Zombies 3D",
+  "summary": "Vertical 3D Plants vs. Zombies clone in Three.js: place plants with sun, defend two lawns, win by clearing waves.",
+  "kind": "threejs",
+  "genre": "strategy",
+  "author": "eimg",
+  "repo": "eimg/plants-vs-zombies",
+  "commit": "d2b40869630bc93560eb9ca5037d74698e926ac1",
+  "reviewed": "2026-12-30",
+  "play": "https://eimaung.com/plants-vs-zombies/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": true,
+  "ai": false,
+  "controls": "Pointer or touch: choose a plant, tap a lawn cell to place it; shovel digs up plants (README).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

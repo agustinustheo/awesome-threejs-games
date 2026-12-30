@@ -1,0 +1,25 @@
+{
+  "slug": "long-wind",
+  "title": "Long Wind (长风)",
+  "summary": "Real-time wuxia action game in three.js: sword combat, parries and dodges, three chapters with bosses. Plays in the browser.",
+  "kind": "threejs",
+  "genre": "action",
+  "author": "jbang2004",
+  "repo": "jbang2004/long-wind",
+  "commit": "2f0755c275ecfc43472fdcab95c6f30922493926",
+  "reviewed": "2026-12-30",
+  "play": "https://jbang2004.github.io/long-wind/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Keyboard and mouse for combat and movement (keydown and mousedown handlers). Touch controls per README.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "random-html-games",
+  "title": "random-html-games",
+  "summary": "Single-file browser games with three.js: Neon Run (racer with score), Nullpoint (explorer with win state), Voidwake.",
+  "kind": "threejs",
+  "genre": "racing",
+  "author": "AlekHolt",
+  "repo": "AlekHolt/random-html-games",
+  "commit": "8d47d07cc7ac2634950bb5452074a7402558f56f",
+  "reviewed": "2026-12-30",
+  "play": "https://alekholt.github.io/random-html-games/neon-run/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Keyboard (keydown listener in neon-run/index.html)",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

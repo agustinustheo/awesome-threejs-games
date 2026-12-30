@@ -1,0 +1,25 @@
+{
+  "slug": "annihilate",
+  "title": "Annihilate",
+  "summary": "Browser action prototype: fight enemies and a robot boss with move combos and special moves, on three.js.",
+  "kind": "threejs",
+  "genre": "action",
+  "author": "gonnavis",
+  "repo": "gonnavis/annihilate",
+  "commit": "df228128d46553587d56504ff47809f02d4de64b",
+  "reviewed": "2026-12-30",
+  "play": "https://raw.githack.com/gonnavis/annihilate/dev/index.html",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "Code MIT; Mixamo models per README, not verified in repo",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Keyboard combos; the README lists the move inputs",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

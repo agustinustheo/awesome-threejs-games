@@ -1,0 +1,25 @@
+{
+  "slug": "valley-ride",
+  "title": "Valley Ride",
+  "summary": "Ride a horse up a mountain valley trail, pass four lantern checkpoints in order, and reach a summit campfire at sunset. No fail state.",
+  "kind": "threejs",
+  "genre": "adventure",
+  "author": "StarKnightt",
+  "repo": "StarKnightt/valley-ride",
+  "commit": "56541674830faf9a453c8fb81406330b8a923116",
+  "reviewed": "2026-12-30",
+  "play": "https://starknightt.github.io/valley-ride/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "W walk, Shift trot or gallop, S rein in, A/D steer, mouse look, Space jump, C camera, T time of day, Enter restart",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

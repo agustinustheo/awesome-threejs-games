@@ -1,0 +1,25 @@
+{
+  "slug": "don-t-sleep-with-the-fishes",
+  "title": "Don't Sleep With The Fishes",
+  "summary": "Single-player survival on a sinking ship: scavenge supplies, fish and dive at sea, survive nights, and reach one of several endings.",
+  "kind": "threejs",
+  "genre": "survival",
+  "author": "corashina",
+  "repo": "corashina/dont-sleep-with-the-fishes",
+  "commit": "64b5a6e7eecc3bbb684a57aced6038a213babb4c",
+  "reviewed": "2026-12-30",
+  "play": "https://dontsleepwiththefishes.pages.dev/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "Code MIT; mixed CC0 and CC-BY models per src/assets/ATTRIBUTION.md",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Keyboard and mouse in a desktop browser with WebGL; phones show a desktop-only notice",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

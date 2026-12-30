@@ -1,0 +1,25 @@
+{
+  "slug": "3d-maze-game",
+  "title": "3D_Maze_Game",
+  "summary": "Browser 3D maze: dig through blocky mazes, fight enemies and reach the goal room. Same maze from a ?seed= URL value.",
+  "kind": "threejs",
+  "genre": "adventure",
+  "author": "ttokunaga-ja",
+  "repo": "ttokunaga-ja/3D_Maze_Game",
+  "commit": "1b310fdc154bf1b13c326626fbd316b7020b532b",
+  "reviewed": "2026-12-30",
+  "play": "https://3dmazegame.takumi-tokunaga.com/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "MIT covers the repo; no separate asset license seen",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Keyboard, pointer and touch input (exact key map not read). Seed set by URL parameter.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}
